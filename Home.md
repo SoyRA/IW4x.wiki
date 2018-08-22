@@ -13,7 +13,7 @@ El objetivo de esta modificación es terminar - a nuestro entender - el desarrol
 - Modo LAN Offline
 - Y mucho más....
 
-## Guía de instalación de IW4
+## Guía de instalación de IW4x
 Puedes ver la guía para instalar IW4x en el Cliente [aquí](https://github.com/SoyRA/IW4x/wiki/Cliente).
 
 Puedes ver la guía para instalar IW4x en el Servidor [aquí](https://github.com/SoyRA/IW4x/wiki/Servidor).
