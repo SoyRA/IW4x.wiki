@@ -3,7 +3,7 @@
 - You can no longer have blank names. 
 - If you have a blank name or use "Unknown Soldier", you will get a message in the console saying that it is invalid. If you host a private match with an invalid name, you will forever be stuck at "Awaiting Gamestate".
 - Javelin glitch is patched as well.
-- Doesn't include the "Hotfix #1" features.
+- Doesn't include the "Hotfix #1" features (unconfirmed).
 
 
 ## Version 0.5.4 Hotfix #1 - [Link](https://cdn.discordapp.com/attachments/258287260179496960/335357436506669056/iw4x.dll)
