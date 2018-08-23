@@ -4,6 +4,8 @@
   - [Pedir ayuda](https://github.com/SoyRA/IW4x/wiki#pedir-ayuda)
   - [Reportar un fallo (bug)](https://github.com/SoyRA/IW4x/wiki#reportar-un-fallo-bug)
   - [Lista de Cambios](https://github.com/SoyRA/IW4x/wiki#lista-de-cambios)
+- [General](https://github.com/SoyRA/IW4x/wiki/General)
+  - [Estructura de carpetas](https://github.com/SoyRA/IW4x/wiki/General#estructura-de-carpetas)
 - [Coming Soon ™](XXX)
   - [Coming Soon ™](XXX)
     - [Coming Soon ™](XXX)
