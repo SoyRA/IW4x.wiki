@@ -20,6 +20,8 @@
   - [Requisitos](https://github.com/SoyRA/IW4x/wiki/Servidor#requisitos)
   - [Instrucciones rápidas para alojar un servidor Party](https://github.com/SoyRA/IW4x/wiki/Servidor#instrucciones-r%C3%A1pidas-para-alojar-un-servidor-party)
   - [Instrucciones rápidas para alojar un servidor Match](https://github.com/SoyRA/IW4x/wiki/Servidor#instrucciones-r%C3%A1pidas-para-alojar-un-servidor-match)
-- [Coming Soon ™](XXX)
-  - [Coming Soon ™](XXX)
-    - [Coming Soon ™](XXX)
+- [Mods](https://github.com/Jawesome99/IW4x/wiki/Mods)
+  - [Crear un Mod](https://github.com/Jawesome99/IW4x/wiki/Create-a-mod)
+  - [Crear un Mapa](https://github.com/Jawesome99/IW4x/wiki/Create-a-map)
+- Solución de problemas
+  - [¿Por qué ves menos servidores que otros en IW4X?](https://github.com/Jawesome99/IW4x/wiki/Why-you-see-fewer-servers-than-others-on-IW4x)
