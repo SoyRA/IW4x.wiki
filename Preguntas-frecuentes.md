@@ -74,3 +74,8 @@ Si sigues teniendo problemas, en [esta pregunta](https://github.com/SoyRA/IW4x/w
 
 ## ¿Por qué no puedo grabar usando OBS, FRAPS, Dxtory, etc?
 - Esto es debido al "Anti-Cheat" que tiene IW4x, algunos de los programas mencionados pueden SOLAMENTE sacar capturas pero no grabar (o incluso, ninguna de las dos). La única solución es poner el juego en **Modo Ventana** y que tu programa capture LA VENTANA DEL JUEGO.
+```c
+// Si tu resolución nativa es de 1920x1080, puedes escribir esto en la consola para tener un "Modo Ventana (Sin Bordes)".
+// Tambien puedes usar programas como "Borderless Gaming" (https://github.com/Codeusa/Borderless-Gaming) para jugar en "Modo Ventana (Sin Bordes)" (mucho más preciso).
+r_mode "1920x1080"; r_aspectRatio "wide 16:9"; r_fullscreen "0"; r_noborder "0"; vid_xpos "-3"; vid_ypos "-26"; vid_restart
+```
