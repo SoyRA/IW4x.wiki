@@ -33,6 +33,3 @@
   - [¿Puedo escribir en mi Titulo?](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes#puedo-escribir-en-mi-titulo)
   - [¿Por qué veo menos servidores que otros en IW4X?](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes#por-qu%C3%A9-veo-menos-servidores-que-otros-en-iw4x)
   - [¿Por qué no puedo grabar usando OBS, FRAPS, Dxtory, etc?](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes#por-qu%C3%A9-no-puedo-grabar-usando-obs-fraps-dxtory-etc)
-- [Optimizar IW4x](XXX)
-  - [Cliente](XXX)
-  - [Servidor](XXX)
