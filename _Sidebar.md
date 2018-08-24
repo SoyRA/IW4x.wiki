@@ -23,5 +23,8 @@
 - [Mods](https://github.com/Jawesome99/IW4x/wiki/Mods)
   - [Crear un Mod](https://github.com/Jawesome99/IW4x/wiki/Create-a-mod)
   - [Crear un Mapa](https://github.com/Jawesome99/IW4x/wiki/Create-a-map)
-- Solución de problemas
-  - [¿Por qué ves menos servidores que otros en IW4X?](https://github.com/Jawesome99/IW4x/wiki/Why-you-see-fewer-servers-than-others-on-IW4x)
+- [Preguntas frecuentes](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes)
+  - [¿Cómo puedo desbloquear todo en IW4x?](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes#c%C3%B3mo-puedo-desbloquear-todo-en-iw4x)
+  - [¿Puedo escribir en mi Titulo?](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes#puedo-escribir-en-mi-titulo)
+  - [¿Por qué veo menos servidores que otros en IW4X?](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes#por-qu%C3%A9-veo-menos-servidores-que-otros-en-iw4x)
+  - [¿Por qué no puedo grabar usando OBS, FRAPS, Dxtory, etc?](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes#por-qu%C3%A9-no-puedo-grabar-usando-obs-fraps-dxtory-etc)
