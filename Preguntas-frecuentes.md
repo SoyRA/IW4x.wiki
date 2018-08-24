@@ -1,3 +1,27 @@
+## ¿Cómo puedo descargar CoD: MW 2?
+- Si no tienes el juego por [Steam](https://store.steampowered.com/app/10180/) (ni un amigo que te lo comparta con el [Préstamo familiar de Steam](https://store.steampowered.com/promotion/familysharing?l=spanish)), puedes mirar este enlace del Tumblr de IW4x: [How to download MW2 for IW4x](https://iw4x.tumblr.com/post/161970002284/install-mw)
+
+## ¿Cuales son los DLCs que tiene IW4x?
+El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, como fourDeltaOne) han creado otros "DLCs" para el juego. Para IW4x, desde el DLC 3 es algo único para IW4x (si tienes dichos mapas por otros clientes, puede que no funcionen y debas descargar los que proporciona IW4x).
+- DLC 1: Stimulus Package ([Steam](https://store.steampowered.com/app/10195/) - [IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
+- DLC 2: Resurgence Pack ([Steam](https://store.steampowered.com/app/10196/) - [IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
+- DLC 3: Nuketown ([IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
+- DLC 4: Classics Pack #1 ([IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
+- DLC 5: Classics Pack #2 ([IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
+- DLC 6: Freighter ([IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
+- DLC 7: Resurrection Pack ([IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
+- DLC 8: Recycled Pack ([IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
+- DLC 9: Necesitas tener los archivos del Modo Individual (SP) para tener este "DLC".
+
+## ¿Cómo puedo verificar mis archivos del juego?
+- Puedes verificar tus archivos del juego mediante un MD5, para esto visita este enlace del Tumblr de IW4x: [Verifying your game files](https://iw4x.tumblr.com/post/176253064559/verifying-your-game-files).
+
+## Me aparece un mensaje diciendo "Faltal Error" / "Fatal Error 0x########" ¿Qué hago?
+- Esto es debido a que IW4x tiene problemas de compatibilidad con Windows 7. Hay varias opciones posibles, para esto visita este enlace del Tumblr de IW4x: [Windows 7: Fatal Error](https://iw4x.tumblr.com/post/166171864664/fatal-error)
+
+## Me aparece un mensaje diciendo "Out of memory error" ¿Qué hago?
+- Hay dos posibles soluciones, la primera es que elimines tu carpeta **players** (o tu **iw4x_config.cfg**) y que al momento de configurar los gráficos de tu juego: pongas todo lo más bajo posible. Y la segunda es que abras un **cmd.exe** como administrador, escribas **bcdedit /set IncreaseUserVa 3072** y reinicies tu PC (si el problema persiste, puedes eliminar esta modificación escribiendo **bcdedit /deletevalue IncreaseUserVa**).
+
 ## ¿Cómo puedo desbloquear todo en IW4x?
 - Tienes dos opciones para desbloquear todo en IW4x:
 1. Iniciar IW4x, en el Menú Principal abrir la **Consola** (pulsando la **Tecla º** que se encuentra abajo del ESC, a la izquierda del 1 y arriba del TAB) y escribir **/unlockstats**, pulsar Intro y listo.
