@@ -26,6 +26,7 @@
 - [Preguntas frecuentes](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes)
   - [¿Cómo puedo descargar CoD: MW 2?](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes#c%C3%B3mo-puedo-descargar-cod-mw-2)
   - [¿Cuales son los DLCs que tiene IW4x?](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes#cuales-son-los-dlcs-que-tiene-iw4x)
+  - [¿Puedo jugar al SP / SO con IW4x?](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes#puedo-jugar-al-sp--so-con-iw4x)
   - [¿Cómo puedo verificar mis archivos del juego?](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes#c%C3%B3mo-puedo-verificar-mis-archivos-del-juego)
   - [Faltal Error / Fatal Error 0x########](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes#me-aparece-un-mensaje-diciendo-faltal-error--fatal-error-0x-qu%C3%A9-hago)
   - [Out of memory error](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes#me-aparece-un-mensaje-diciendo-out-of-memory-error-qu%C3%A9-hago)
