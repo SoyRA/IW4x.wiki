@@ -13,6 +13,21 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 - DLC 8: Recycled Pack ([IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
 - DLC 9: Necesitas tener los archivos del Modo Individual (SP) para tener este "DLC".
 
+## ¿Puedo jugar al SP / SO con IW4x?
+- La respuesta simple es **NO**. Dado que **IW4x** es solo para el **MP**.
+- Si estas usando un **Crack** para el **SP** / **SO** (**iw4sp.exe**), deberás de quitar estos archivos de la carpeta **main**:
+```
+- iw_dlc3_00.iwd
+- iw_dlc4_00.iwd
+- iw_dlc4_01.iwd
+- iw_dlc5_00.iwd
+- iw_dlc5_01.iwd
+- iw_dlc6_00.iwd
+- iw_dlc7_00.iwd
+- iw_dlc8_00.iwd
+```
+- Si no tienes un crack ni nada, puedes usar este que fue dado por **IW4x** (y dicen que podes pedir ayuda al respecto en **#support**): [IW4-SP-SO.zip](https://files.catbox.moe/gigrim.zip)
+
 ## ¿Cómo puedo verificar mis archivos del juego?
 - Puedes verificar tus archivos del juego mediante un MD5, para esto visita este enlace del Tumblr de IW4x: [Verifying your game files](https://iw4x.tumblr.com/post/176253064559/verifying-your-game-files).
 
