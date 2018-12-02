@@ -27,3 +27,13 @@ start t6rzm.exe -offline
 - Todos los servidores que utilicen [IW4MAdmin](https://raidmax.org/IW4MAdmin/), podrán aparecer en su **[Lista de Servidores](http://api.raidmax.org:5000/servers)**.
 - Si quieres **crear un servidor** y necesitas los **CFG** (o quieres los actualizados), puedes visitar [T6ServerConfigs](https://github.com/xerxes-at/T6ServerConfigs).
   - El cual yo he aportado muchos otros comandos y demás cosas. :P 
+
+***
+
+## Skidrow / nosTEAM
+- Tanto **Skidrow** como **nosTEAM** no son compatibles ni soportados por PlutoT6.
+  - Deberás conseguir una copia mejor, con sus archivos actualizados.
+
+## Alternativas
+- 🅰️ Conseguir el juego por [Steam](http://bit.ly/2x2l5Bb) (o que un amigo que lo tenga, te lo comparta con el [Préstamo familiar de Steam](http://bit.ly/2oX7qal)). El cual podrás usar cualquier idioma con PlutoT6.
+- 🅱️ Conseguir una copia pirata que sea compatible, como es el caso de [FitGirl Repack](https://u.nu/c73b). Funciona al 100% en Inglés o en Ruso, en otros idiomas puede causar fallos.
