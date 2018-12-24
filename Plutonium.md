@@ -1,8 +1,7 @@
 <blockquote>
 <p><b>⚠️ Aviso</b><br>
-<b>-</b> Este no es el <b>Parche LAN</b> oficial, ese aún no ha sido lanzado!<br>
-<b>-</b> Esto es solo para <b>PlutoT6</b>, tan solo son los archivos del cliente y dos accesos directos para iniciarlo en <b>Modo Offline</b>.<br>
-&ensp;<b>*</b> No tendrás la lista de servidores dentro del juego, ni tampoco podrás guardar tus estadísticas y otros datos de jugador.</p>
+<b>-</b> Este es el <b>Parche LAN</b> oficial, ha sido lanzado!<br>
+<b>-</b> Esto es solo para <b>PlutoT6</b>, dado que no tienen planes de hacer nada para PlutoIW5.<br></p>
 </blockquote>
 
 ## Plutonium
@@ -10,24 +9,9 @@
 - Debido a un fallo en el lanzador oficial de Plutonium, los juegos ya no se pueden ejecutar en Modo Offline de la forma habitual.
 
 ## PlutoT6
-- El moderador **H3X1C** resubió los archivos de cliente con archivos por lotes para la ejecución fuera de línea:
-![Plutonium-PlutoT6.png](https://images2.imgbox.com/3e/8b/8I19tCn7_o.png)
-- El enlace es [https://drive.google.com/file/d/1I5nB10JktPM7ghsj4hWu_1H7JX1Kc8Lk](https://drive.google.com/file/d/1I5nB10JktPM7ghsj4hWu_1H7JX1Kc8Lk)
-- Si ya tienes PlutoT6 pero necesitas el código de los **.bat**:
-```Batch
-:: LaunchOfflineMultiplayer.bat
-start t6rmp.exe -offline
-
-
-:: LaunchOfflineZombies.bat
-start t6rzm.exe -offline
-```
-
-## Lista de Servidores
-- Todos los servidores que utilicen [IW4MAdmin](https://raidmax.org/IW4MAdmin/), podrán aparecer en su **[Lista de Servidores](http://api.raidmax.org:5000/servers)**.
-  - Puedes usar este **[PlutoT6-Server-Fix.zip](https://www.mediafire.com/file/8zqp1c62j2543bs/PlutoT6-Server-Fix.zip/file)**, el cual hace que la **lista de servidores (dentro del juego)** tome los datos de IW4MAdmin (así no tienes que visitar la página de arriba cada vez que quieras buscar un servidor).
-- Si quieres **crear un servidor** y necesitas los **CFG** (o quieres los actualizados), puedes visitar [T6ServerConfigs](https://github.com/xerxes-at/T6ServerConfigs).
-  - El cual yo he aportado muchos otros comandos y demás cosas. :P 
+- Necesitas descargar este archivo: [r353.zip](https://cache.plutonium.pw/r353.zip). Y pegar (y reemplazar si lo pide) todo su contenido en la carpeta donde tienes tu CoD: BO II instalado.
+  - Si quieres tener un nombre, debes abrir la consola, escribir **name XXX** y pulsar Enter. :P 
+  - Obviamente, para cualquier tipo de soporte y eso...escribe en su [Discord](https://discordapp.com/invite/a6JM2Tv)
 
 ***
 
