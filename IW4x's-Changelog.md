@@ -1,3 +1,23 @@
+## Version 0.6.0 - [Link](https://github.com/SoyRA/IW4x#enlaces-de-iw4x)
+- Added
+  - Implement unbanclient command.
+  - Implement /serverlist api endpoint on dedicated servers
+  - Add dvar to control the server query rate (net_serverQueryLimit &
+net_serverFrames)
+- Changed
+  - Update dependencies
+- Fixed
+  - Fix mods not working in private matches.
+  - Fix multiple game structures (map tools)
+  - Fix multiple vulnerability's
+  - Fix lag spikes on lower end PCs
+  - Fix invalid name check
+  - Fix openLink command crash issue
+  - Fix lobby server map downloading
+  - Fix steam integration
+- Known issues
+  - HTTPS is not supported for fast downloads at the moment.
+
 ## Version 0.5.4-Dirty (Hotfix #2) - [Link](https://cdn.discordapp.com/attachments/414631181213106188/481580540332474379/iw4x.dll)
 - We recommend all server owners to update to this.
 - You can no longer have blank names. 
