@@ -18,7 +18,7 @@ net_serverFrames)
 - Known issues
   - HTTPS is not supported for fast downloads at the moment.
 
-## Version 0.5.4-Dirty (Hotfix #2) - [Link](https://cdn.discordapp.com/attachments/414631181213106188/481580540332474379/iw4x.dll)
+## Version 0.5.4-Dirty (Hotfix #2)
 - We recommend all server owners to update to this.
 - You can no longer have blank names. 
 - If you have a blank name or use "Unknown Soldier", you will get a message in the console saying that it is invalid. If you host a private match with an invalid name, you will forever be stuck at "Awaiting Gamestate".
@@ -26,12 +26,12 @@ net_serverFrames)
 - Doesn't include the "Hotfix #1" features (unconfirmed).
 
 
-## Version 0.5.4-21-g9c1ad433 (Hotfix #1) - [Link](https://cdn.discordapp.com/attachments/258287260179496960/335357436506669056/iw4x.dll)
+## Version 0.5.4-21-g9c1ad433 (Hotfix #1)
 - If you have problems with the serverlist or with your servers, this dll contains a few bugfixes. For the serverlist, the query rate has been drastically reduced. This means that loading the serverlist will be much slower, but it should show all servers. You can manually adjust the rate by increasing the dvar `net_serverQueryLimit`. This defines how many servers are queried each frame (the higher, the more servers are queried per frame). You can also adjust `net_serverFrames`. This defines how many query frames there are per second. So the higher you set it, the more query frames there are per second (and together with net_serverQueryLimit, the more servers will be queried, reducing the overall loading time). Increasing that value might result in servers getting lost depending on your router/isp/whatever. You might have to fiddle around with those dvars until you get the best rate that shows all servers.
 - You can get a little more information about both commands at: [Why you see fewer servers than others on IW4x?](https://github.com/Jawesome99/IW4x/wiki/Why-you-see-fewer-servers-than-others-on-IW4x)
 
 
-## Version 0.5.4 - [Link](https://github.com/SoyRA/IW4x#enlaces-de-iw4x)
+## Version 0.5.4
 - Added
   - Integrate IW4MVM by luckyy.
 - Changed
