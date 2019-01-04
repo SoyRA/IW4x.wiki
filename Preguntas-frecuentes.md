@@ -26,7 +26,8 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 - iw_dlc7_00.iwd
 - iw_dlc8_00.iwd
 ```
-- Si no tienes un crack ni nada, puedes usar este que fue dado por **IW4x** (y dicen que podes pedir ayuda al respecto en **#support**): [IW4-SP-SO.zip](https://files.catbox.moe/gigrim.zip)
+- Si no tienes un crack ni nada, puedes usar este que fue dado por **IW4x** (y dicen que podes pedir ayuda al respecto en **#support**): [single_player.zip](https://cdn.discordapp.com/attachments/219514629703860235/529154496060850176/single_player.zip)
+  - Requiere que el Puerto 28960 esté abierto (TCP y UDP) para jugar al SO con alguien más.
 
 ## ¿Cómo puedo verificar mis archivos del juego?
 - Puedes verificar tus archivos del juego mediante un MD5, para esto visita este enlace del Tumblr de IW4x: [Verifying your game files](https://iw4x.tumblr.com/post/176253064559/verifying-your-game-files).
@@ -62,7 +63,7 @@ Por lo tanto, en lugar de tener una conexión entrante que entrega una lista de 
 ### Entonces, ¿por qué esto causa problemas?
 Ver pocos servidores es casi siempre un problema de su Router; los Routers antiguos de gama baja pueden no ser capaces de manejar la cantidad de conexiones entrantes a la vez, algunos incluso pueden colapsar debido a eso; los Router más nuevos y de gama alta pueden ver la cantidad de conexiones entrantes como un intento de DDoS, y por lo tanto bloquearlos.
 
-Esto hará que los servidores no aparezcan. Los desarrolladores de IW4x intentaron solucionar este problema (con el [Hotfix #1](https://github.com/SoyRA/IW4x/wiki/IW4x's-Changelog#version-054-21-g9c1ad433-hotfix-1---link)) ralentizando las peticiones, extendiéndolas a lo largo de un periodo de tiempo más largo, aquí es donde entran los comandos `net_serverQueryLimit` y `net_serverFrames`.
+Esto hará que los servidores no aparezcan. Los desarrolladores de IW4x intentaron solucionar este problema ralentizando las peticiones, extendiéndolas a lo largo de un periodo de tiempo más largo, aquí es donde entran los comandos `net_serverQueryLimit` y `net_serverFrames`.
 
 
 `net_serverQueryLimit` define cuántos servidores se consultan por marco de consulta. Un número mayor significa que más servidores le envían su información simultáneamente. Un valor de 10 significará que diez servidores le están enviando su información por marco de consulta.
@@ -82,7 +83,7 @@ Valores de 3 en cada uno significará que hay `3 * 3 / 1 segundo = 9 servidores 
 
 ### Muy bonito todo...¿y qué opciones tengo al respecto?
 - Abrir el juego y poner en la consola **/addnode waliant.pw**, luego abrir la lista de servidores y probar (recuerda de usar la **Fuente** / **Source** en **Internet** y reiniciar todos los **Filtros** / **Filters** en la lista de servidores).
-- Usar el **[Hotfix #1](https://github.com/SoyRA/IW4x/wiki/IW4x's-Changelog#version-054-21-g9c1ad433-hotfix-1---link)** que te permite modificar la cantidad de IPs/Seg que dará la lista de servidores usando los comandos **net_serverFrames** y **net_serverQueryLimit**
+- Modificar la cantidad de IPs/Seg que dará la lista de servidores usando los comandos **net_serverFrames** y **net_serverQueryLimit**
 - Mover el archivo **[favourites.json](https://cdn.discordapp.com/attachments/275267435945263104/469702582563110923/favourites.json)** y **[nodes.dat](https://cdn.discordapp.com/attachments/219514629703860235/349133675557945358/nodes.dat)** a la carpeta **players**. Y tiene dos opciones: Probar buscando por INTERNET, o probar buscando por FAVORITOS.
 
 Si sigues teniendo problemas, en [esta pregunta](https://github.com/SoyRA/IW4x/wiki/Preguntas-frecuentes#por-qu%C3%A9-veo-menos-servidores-que-otros-en-iw4x) se aclara que puede ser porque tu Router es malo para aguantar muchas IPs/Seg o porque tienes alguna opción de seguridad (como Anti-DoS / DDoS) que interfiere (también se dice que algunos miembros lo solucionaron porque tenían una opción para "Permitir paquetes dañados" o algo así).
