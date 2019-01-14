@@ -1,5 +1,6 @@
 ## ¿Cómo puedo descargar CoD: MW 2?
 - Si no tienes el juego por [Steam](https://store.steampowered.com/app/10180/) (ni un amigo que te lo comparta con el [Préstamo familiar de Steam](https://store.steampowered.com/promotion/familysharing?l=spanish)), puedes mirar este enlace del Tumblr de IW4x: [How to download MW2 for IW4x](https://iw4x.tumblr.com/post/161970002284/install-mw)
+  - Si prefieres, puedes usar el de [FitGirl Repacks](http://fitgirl-repacks.site/call-duty-modern-warfare-2-2-dlc/). No olvides de leer el apartado **Selective Download**, ejecutar el **Verify BIN files before installation.bat** tras la descarga (para verificar el estado de tus archivos) y que deberás mover (tras la instalación) todos los archivos **.ff** en **\CoD MW 2\zone** a la carpeta **\CoD MW 2\zone\dlc**.
 
 ## ¿Cuales son los DLCs que tiene IW4x?
 El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, como fourDeltaOne) han creado otros "DLCs" para el juego. Para IW4x, desde el DLC 3 es algo único para IW4x (si tienes dichos mapas por otros clientes, puede que no funcionen y debas descargar los que proporciona IW4x).
