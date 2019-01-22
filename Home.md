@@ -14,9 +14,9 @@ El objetivo de esta modificación es terminar - a nuestro entender - el desarrol
 - Y mucho más....
 
 ## Guía de instalación de IW4x
-Puedes ver la guía para instalar IW4x en el Cliente [aquí](../Cliente).
+Puedes ver la guía para instalar IW4x en el Cliente [aquí](../wiki/Cliente).
 
-Puedes ver la guía para instalar IW4x en el Servidor [aquí](../Servidor).
+Puedes ver la guía para instalar IW4x en el Servidor [aquí](../wiki/Servidor).
 
 ## Pedir ayuda
 Puedes pedir ayuda en el [Discord](https://discord.gg/sKeVmR3) de IW4x (debes hacerlo en Inglés, salvo en el canal #regional que puedes hacerlo en Español y cualquier otro idioma).
@@ -45,4 +45,4 @@ Puedes reportar un fallo en el [Discord](https://discord.gg/sKeVmR3) de IW4x (de
 
 ## Lista de Cambios
 - Si quieres ver información de todas (o casi todas) las versiones que tuvo IW4x, puedes visitar el siguiente enlace:
-- [IW4x's Changelog](../IW4x's-Changelog)
+- [IW4x's Changelog](../wiki/IW4x's-Changelog)
