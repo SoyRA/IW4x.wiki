@@ -37,14 +37,22 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 - Esto es debido a que IW4x tiene problemas de compatibilidad con Windows 7. Hay varias opciones posibles, para esto visita este enlace del Tumblr de IW4x: [Windows 7: Fatal Error](https://iw4x.tumblr.com/post/166171864664/fatal-error)
 
 ## Me aparece un mensaje diciendo "Out of memory error" ¿Qué hago?
-- Hay dos posibles soluciones, la primera es que elimines tu carpeta **players** (o tu **iw4x_config.cfg**) y que al momento de configurar los gráficos de tu juego: pongas todo lo más bajo posible. Y la segunda es que abras un **cmd.exe** como administrador, escribas **bcdedit /set IncreaseUserVa 3072** y reinicies tu PC (si el problema persiste, puedes eliminar esta modificación escribiendo **bcdedit /deletevalue IncreaseUserVa**).
+- **Opción A**: Elimina tu carpeta **players** (o tú **iw4x_config.cfg**), y al momento de configurar los gráficos de tu juego: pon todo lo más bajo posible.
+- **Opción B**: Abre un **cmd.exe** como administrador, escribe **bcdedit /set IncreaseUserVa 3072** y reinicia tu PC (si el problema persiste, puedes eliminar esta modificación escribiendo **bcdedit /deletevalue IncreaseUserVa**).
+- **Opción C**: Asegurate de tener [Memoria Virtual](https://computerhoy.com/noticias/software/windows-10-aumentar-memoria-virtual-71977) suficiente (investiga un poco más sobre esto, dado que no deberías meter mucha Memoria Virtual si tenes (por ejemplo) 32 GB de Memoria RAM).
+
+## Inicio el juego pero la pantalla está en negro ¿Qué hago?
+- **Opción A**: Si tienes una GPU de NVIDIA, desactiva el [GeForce Experience Share In-game Overlay](https://nvidia.custhelp.com/app/answers/detail/a_id/4228/~/disabling-the-geforce-experience-share-in-game-overlay) (y cualquier otro Overlay como el Discord, Steam, FRAPS, etc.)
+- **Opción B**: Haz click derecho al **iw4x.exe** para seleccionar **Propiedades**, luego ve a **Compatibilidad** y pon el **Modo de compatibilidad** en **Windows 8**
+- **Opción C**: Revierte tu Controlador de Nvidia a la [versión 417.35](https://www.nvidia.com/Download/Find.aspx)
+- **Opción D**: Desactiva **DEP** ejecutando este [archivo.bat](https://dbr.ee/P5r9) como administrador.
 
 ## ¿Cómo puedo desbloquear todo en IW4x?
 - Tienes dos opciones para desbloquear todo en IW4x:
 1. Iniciar IW4x, en el Menú Principal abrir la **Consola** (pulsando la **Tecla º** que se encuentra abajo del ESC, a la izquierda del 1 y arriba del TAB) y escribir **/unlockstats**, pulsar Intro y listo.
 2. Iniciar IW4x, en el Menú Principal ir a **Cuartel** (**Barracks**) y hacer click en **Unlock Stats**.
 
-## ¿Puedo escribir en mi Titulo?
+## ¿Puedo escribir en mi Título?
 - Si, para eso debes abrir la **Consola** (pulsando la **Tecla º** que se encuentra abajo del ESC, a la izquierda del 1 y arriba del TAB) y escribir **/customtitlte "XXX"**, pulsar Intro y listo (obviamente, reemplaza **XXX** con lo que quieras).
 
 ## ¿Por qué veo menos servidores que otros en IW4X?
