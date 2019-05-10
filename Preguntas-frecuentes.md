@@ -94,6 +94,7 @@ Valores de 3 en cada uno significará que hay `3 * 3 / 1 segundo = 9 servidores 
 - Abrir el juego y poner en la consola **/addnode waliant.pw**, luego abrir la lista de servidores y probar (recuerda de usar la **Fuente** / **Source** en **Internet** y reiniciar todos los **Filtros** / **Filters** en la lista de servidores).
 - Modificar la cantidad de IPs/Seg que dará la lista de servidores usando los comandos **net_serverFrames** y **net_serverQueryLimit**
 - Mover el archivo **[favourites.json](https://cdn.discordapp.com/attachments/275267435945263104/469702582563110923/favourites.json)** y **[nodes.dat](https://cdn.discordapp.com/attachments/219514629703860235/349133675557945358/nodes.dat)** a la carpeta **players**. Y tiene dos opciones: Probar buscando por INTERNET, o probar buscando por FAVORITOS.
+- Usar la **[lista de servidores web](https://forums.verum-clutch.com/serverlist/)** (en la pestaña **IW4X SERVERLIST**) y entrar desde ahí (o copiando la IP:Puerto para entrar usando **/connect IP:Puerto**).
 
 Si sigues teniendo problemas, en [esta pregunta](../wiki/Preguntas-frecuentes#por-qu%C3%A9-veo-menos-servidores-que-otros-en-iw4x) se aclara que puede ser porque tu Router es malo para aguantar muchas IPs/Seg o porque tienes alguna opción de seguridad (como Anti-DoS / DDoS) que interfiere (también se dice que algunos miembros lo solucionaron porque tenían una opción para "Permitir paquetes dañados" o algo así).
 
