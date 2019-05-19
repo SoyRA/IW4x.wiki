@@ -27,7 +27,7 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 - iw_dlc7_00.iwd
 - iw_dlc8_00.iwd
 ```
-- Si no tienes un crack ni nada, puedes usar este que fue dado por **IW4x** (y dicen que podes pedir ayuda al respecto en **#support**): [single_player.zip](https://cdn.discordapp.com/attachments/219514629703860235/529154496060850176/single_player.zip)
+- Si no tienes un crack ni nada, puedes usar este que fue dado por **IW4x** (y dicen que podes pedir ayuda al respecto en **#support**): [IW4-SP-SO.7z](https://github.com/SoyRA/IW4x/blob/master/Cliente/IW4-SP-SO.7z)
   - Requiere que el Puerto 28960 esté abierto (TCP y UDP) para jugar al SO con alguien más.
 
 ## ¿Cómo puedo verificar mis archivos del juego?
