@@ -45,7 +45,7 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 - **Opción A**: Si tienes una GPU de NVIDIA, desactiva el [GeForce Experience Share In-game Overlay](https://nvidia.custhelp.com/app/answers/detail/a_id/4228/~/disabling-the-geforce-experience-share-in-game-overlay) (y cualquier otro Overlay como el Discord, Steam, FRAPS, etc.)
 - **Opción B**: Haz click derecho al **iw4x.exe** para seleccionar **Propiedades**, luego ve a **Compatibilidad** y pon el **Modo de compatibilidad** en **Windows 8**
 - **Opción C**: Revierte tu Controlador de Nvidia a la [versión 417.35](https://www.nvidia.com/Download/Find.aspx)
-- **Opción D**: Desactiva **DEP** ejecutando este [archivo.bat](https://dbr.ee/P5r9) como administrador.
+- **Opción D**: Desactiva **DEP** ejecutando el [Editar-DEP.bat](https://github.com/SoyRA/IW4x/blob/master/Recursos/Editar-DEP.bat) como administrador.
 
 ## ¿Cómo puedo desbloquear todo en IW4x?
 - Tienes dos opciones para desbloquear todo en IW4x:
@@ -61,11 +61,11 @@ Al jugar en IW4x usted puede notar que la lista de servidores ocasionalmente mue
 
 Esto se debe a la descentralización de IW4x. En circunstancias normales recibiría una lista de servidores de uno o varios servidores maestros, así:
 
-![IMG-01](https://camo.githubusercontent.com/ad0c1181355d30acf6586be225b6d1e1c69ef10a/68747470733a2f2f692e696d6775722e636f6d2f70735a5a6362622e706e67)
+<p align="center"><img src="https://raw.githubusercontent.com/SoyRA/IW4x/master/Recursos/IW4-Servidor-Maestro.jpg" alt="IW4-Servidor-Maestro.jpg" height="497" width="729"></p>
 
 Sin embargo, IW4x utiliza un sistema descentralizado en el que los servidores informan directamente al cliente de su presencia y envían su información, de esta forma:
 
-![IMG-02](https://camo.githubusercontent.com/0604e22667791a839c9cff69e69a3a0bd96a3032/68747470733a2f2f692e696d6775722e636f6d2f454930394565772e706e67)
+<p align="center"><img src="https://raw.githubusercontent.com/SoyRA/IW4x/master/Recursos/IW4x-Nodo.jpg" alt="IW4x-Nodo.jpg" height="497" width="429"></p>
 
 Por lo tanto, en lugar de tener una conexión entrante que entrega una lista de servidores, tiene múltiples conexiones entrantes, potencialmente cientos de conexiones entrantes simultáneas que envían información a su cliente.
 
