@@ -51,6 +51,10 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 - Tu nombre puede ser alfanumérico, con espacios, con color y con caracteres ASCII.
   - Si te llamas **^1Lös Vikt** no funcionará por tener **ö**.
 
+## Intento conectar a un servidor y me sale: XUID doesn't match the certificate!
+- Cierra el juego y verifica que no haya ningún proceso **iw4x.exe** en el administrador de tareas (en caso de haber, finalizalo).
+  - Si eso no funciona, ve a la carpeta **players** y borra el archivo **guid.dat** (con el juego cerrado completamente).
+
 ## ¿Cómo puedo desbloquear todo en IW4x?
 - Tienes dos opciones para desbloquear todo en IW4x:
 1. Iniciar IW4x, en el Menú Principal abrir la **Consola** (pulsando la **Tecla º** que se encuentra abajo del ESC, a la izquierda del 1 y arriba del TAB) y escribir **/unlockstats**, pulsar Intro y listo.
