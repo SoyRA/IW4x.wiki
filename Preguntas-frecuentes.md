@@ -47,6 +47,10 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 - **Opción C**: Revierte tu Controlador de Nvidia a la [versión 417.35](https://www.nvidia.com/Download/Find.aspx)
 - **Opción D**: Desactiva **DEP** ejecutando el [Editar-DEP.bat](https://github.com/SoyRA/IW4x/blob/master/Recursos/Editar-DEP.bat) como administrador.
 
+## Intento conectar a un servidor y me sale: Server Disconnected
+- Tu nombre puede ser alfanumérico, con espacios, con color y con caracteres ASCII.
+  - Si te llamas **^1Lös Vikt** no funcionará por tener **ö**.
+
 ## ¿Cómo puedo desbloquear todo en IW4x?
 - Tienes dos opciones para desbloquear todo en IW4x:
 1. Iniciar IW4x, en el Menú Principal abrir la **Consola** (pulsando la **Tecla º** que se encuentra abajo del ESC, a la izquierda del 1 y arriba del TAB) y escribir **/unlockstats**, pulsar Intro y listo.
