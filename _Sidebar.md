@@ -35,6 +35,8 @@
   - [¿Cómo puedo verificar mis archivos del juego?](../wiki/Preguntas-frecuentes#c%C3%B3mo-puedo-verificar-mis-archivos-del-juego)
   - [Faltal Error / Fatal Error 0x########](../wiki/Preguntas-frecuentes#me-aparece-un-mensaje-diciendo-faltal-error--fatal-error-0x-qu%C3%A9-hago)
   - [Out of memory error](../wiki/Preguntas-frecuentes#me-aparece-un-mensaje-diciendo-out-of-memory-error-qu%C3%A9-hago)
+  - [Intento conectar a un servidor y me sale: Server Disconnected](../wiki/Preguntas-frecuentes#intento-conectar-a-un-servidor-y-me-sale-server-disconnected)
+  - [Intento conectar a un servidor y me sale: XUID doesn't match the certificate!](../wiki/Preguntas-frecuentes#intento-conectar-a-un-servidor-y-me-sale-xuid-doesnt-match-the-certificate)
   - [¿Cómo puedo desbloquear todo en IW4x?](../wiki/Preguntas-frecuentes#c%C3%B3mo-puedo-desbloquear-todo-en-iw4x)
   - [¿Puedo escribir en mi Titulo?](../wiki/Preguntas-frecuentes#puedo-escribir-en-mi-titulo)
   - [¿Por qué veo menos servidores que otros en IW4X?](../wiki/Preguntas-frecuentes#por-qu%C3%A9-veo-menos-servidores-que-otros-en-iw4x)
