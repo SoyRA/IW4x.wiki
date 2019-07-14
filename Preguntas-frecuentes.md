@@ -1,6 +1,8 @@
 ## ¿Cómo puedo descargar CoD: MW 2?
-- Si no tienes el juego por [Steam](https://store.steampowered.com/app/10180/) (ni un amigo que te lo comparta con el [Préstamo familiar de Steam](https://store.steampowered.com/promotion/familysharing?l=spanish)), puedes mirar este enlace del Tumblr de IW4x: [How to download MW2 for IW4x](https://iw4x.tumblr.com/post/161970002284/install-mw)
-  - Si prefieres, puedes usar el de [FitGirl Repacks](http://fitgirl-repacks.site/call-duty-modern-warfare-2-2-dlc/). No olvides de leer el apartado **Selective Download**, ejecutar el **Verify BIN files before installation.bat** tras la descarga (para verificar el estado de tus archivos) y que deberás mover (tras la instalación) todos los archivos **.ff** en **\CoD MW 2\zone** a la carpeta **\CoD MW 2\zone\dlc**.
+- Puedes comprar el juego en [Steam](https://store.steampowered.com/app/10180/) o pedirselo a un amigo con el [Préstamo familiar de Steam](https://store.steampowered.com/promotion/familysharing?l=spanish).
+- Puedes visitar el Tumblr de IW4x: [How to download MW2 for IW4x](https://iw4x.tumblr.com/post/161970002284/install-mw).
+- Puedes usar el de [FitGirl Repacks](http://fitgirl-repacks.site/call-duty-modern-warfare-2-2-dlc/).
+  - No olvides de leer el apartado **Selective Download**, ejecutar el **Verify BIN files before installation.bat** tras la descarga (para verificar el estado de tus archivos) y que deberás mover (tras la instalación) todos los archivos **.ff** en **\CoD MW 2\zone** a la carpeta **\CoD MW 2\zone\dlc**.
 
 ## ¿Cuales son los DLCs que tiene IW4x?
 El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, como fourDeltaOne) han creado otros "DLCs" para el juego. Para IW4x, desde el DLC 3 es algo único para IW4x (si tienes dichos mapas por otros clientes, puede que no funcionen y debas descargar los que proporciona IW4x).
@@ -35,6 +37,7 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 
 ## Me aparece un mensaje diciendo "Faltal Error" / "Fatal Error 0x########" ¿Qué hago?
 - Esto es debido a que IW4x tiene problemas de compatibilidad con Windows 7. Hay varias opciones posibles, para esto visita este enlace del Tumblr de IW4x: [Windows 7: Fatal Error](https://iw4x.tumblr.com/post/166171864664/fatal-error)
+  - También puede ser que tu Antivirus este bloqueando IW4x, así que añade toda la carpeta del juego a la lista blanca.
 
 ## Me aparece un mensaje diciendo "Out of memory error" ¿Qué hago?
 - **Opción A**: Elimina tu carpeta **players** (o tú **iw4x_config.cfg**), y al momento de configurar los gráficos de tu juego: pon todo lo más bajo posible.
@@ -47,6 +50,17 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 - **Opción C**: Revierte tu Controlador de Nvidia a la [versión 417.35](https://www.nvidia.com/Download/Find.aspx)
 - **Opción D**: Desactiva **DEP** ejecutando el [Editar-DEP.bat](https://github.com/SoyRA/IW4x/blob/master/Recursos/Editar-DEP.bat) como administrador.
 
+## A veces el juego se crashea, pero no puedo abrir el Administrador de Tareas y debo apagar la PC.
+- Puedes jugar en Modo Ventana, así podrás acceder al Administrador de Tareas. O bien, usar programas como [SuperF4](https://stefansundin.github.io/superf4/).
+  - También puedes marcar la opción **Siempre visible** en las **Opciones** del administrador de tareas (así cuando lo abres con <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd> o <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Supr</kbd> estará por encima de todas las demás ventanas).
+
+## Cumplo con los requisitos recomendados, y aún así tengo FPS bajos!
+- Desactiva todos los Overlays que tengas.
+  - Como el de Steam, Discord, ShadowPlay, MSI Afterburner, Gamer DVR, etc.
+
+## Si se ejecuta un Mod, sea cual sea, tengo 10-40 FPS!
+- Abre la consola y escribe `/cl_modVidRestart 0`
+
 ## Intento conectar a un servidor y me sale: Server Disconnected
 - Tu nombre puede ser alfanumérico, con espacios, con color y con caracteres ASCII.
   - Si te llamas **^1Lös Vikt** no funcionará por tener **ö**.
@@ -54,6 +68,12 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 ## Intento conectar a un servidor y me sale: XUID doesn't match the certificate!
 - Cierra el juego y verifica que no haya ningún proceso **iw4x.exe** en el administrador de tareas (en caso de haber, finalizalo).
   - Si eso no funciona, ve a la carpeta **players** y borra el archivo **guid.dat** (con el juego cerrado completamente).
+
+## Hice un servidor en Modo Pary, pero tengo este mensaje: Waiting for public key for minidump upload address.
+- No es un error, y tu servidor debería de funcionar correctamente. :P 
+
+## Los jugadores son expulsados por "Server is for low ping players only" pero su ping es inferior al límite establecido.
+- Es un bug, el servidor deberá establecer su `sv_maxPing` en `"0"`
 
 ## ¿Cómo puedo desbloquear todo en IW4x?
 - Tienes dos opciones para desbloquear todo en IW4x:
