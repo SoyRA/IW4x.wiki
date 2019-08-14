@@ -1,1 +1,1 @@
-**AVISO** -  La información en esta Wiki puede o no ser exacta. Si tiene información más precisa, no dude en solicitar una edición.
+<p align="center"><b>AVISO</b><br>La información aquí presente puede no ser 100% precisa.<br>Si crees que necesita algún cambio, puedes solicitarlo.</p>
