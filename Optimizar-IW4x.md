@@ -215,7 +215,7 @@ mss32.dll
 
 ## Paso #02: Agregar / Editar algunos comandos en el .BAT y .CFG
 - Te recomiendo usar un editor de texto más "avanzado" que el **Bloc de notas** o **WordPad**, algo como [Notepad++](https://notepad-plus-plus.org/).
-- Los archivos que vas a editar, son: **[Servidor.cfg](https://github.com/SoyRA/IW4x/blob/master/Servidor/main/Servidor.cfg)** y **[IW4x-Server-Launcher.bat](https://github.com/SoyRA/IW4x/blob/master/Servidor/IW4x-Server-Launcher.bat)** (o el acceso directo que hayas creado del **IW4x.exe**)
+- Los archivos que vas a editar, son: **[Servidor.cfg](../../IW4x/blob/master/Servidor/main/Servidor.cfg)** y **[IW4x-Server-Launcher.bat](../../IW4x/blob/master/Servidor/IW4x-Server-Launcher.bat)** (o el acceso directo que hayas creado del **IW4x.exe**)
 
 <blockquote>
 <p>⚠️ Aviso<br>
