@@ -3,11 +3,11 @@ Aquí puede encontrar la configuración específica del cliente.
 ## Instalación
 Tienes que cumplir los siguientes requisitos para jugar IW4x:
 - Una conexión a Internet
-- Una instalación limpia de [Call of Duty: Modern Warfare 2](https://store.steampowered.com/app/10180/)
+- Una instalación limpia de [Call of Duty: Modern Warfare 2](../Preguntas-frecuentes#cómo-puedo-descargar-cod-mw-2)
 
 Para instalar IW4x siga las siguientes instrucciones:
 - Copie la carpeta del juego a una ubicación diferente
-- Descargue el **Updater.exe** o el archivo **.zip** de nuestro [sitio web](https://github.com/SoyRA/IW4x#enlaces-de-iw4x). Utilice los Mirrors si desea obtener la máxima velocidad de descarga (y en caso de no estar usando Tor como Navegador).
+- Descargue el **Updater.exe** o el archivo **.zip** de nuestro [sitio web](../../IW4x#enlaces-de-iw4x). Utilice los Mirrors si desea obtener la máxima velocidad de descarga (y en caso de no estar usando Tor como Navegador).
   - Updater: Copie el Updater.exe a la carpeta del juegos e inicie el mismo.
   - ZIP: Extraiga el archivo .zip directamente en su carpeta del juego.
 - Inicie el juego con el **iw4x.exe**
