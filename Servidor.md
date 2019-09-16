@@ -39,7 +39,7 @@ Debe cumplir los siguientes requisitos para poder alojar un servidor en IW4x:
 - Extraiga los archivos de IW4x en su carpeta de CoD: MW 2
 - Descargue el [📥 Party.info](../../IW4x/blob/master/Servidor/iw4x/Party.info) y colóquelo en la carpeta **iw4x**, edítelo según sus necesidades.
 - Descargue el [📥 Servidor.cfg](../../IW4x/blob/master/Servidor/main/Servidor.cfg) y colóquelo en la carpeta **players**, edítelo según sus necesidades.
-- Descargue el [📥 IW4x-Server-Launcher.bat](../../IW4x/blob/master/Servidor/IW4x-Server-Launcher.bat) y colóquelo en la carpeta principal del CoD: MW 2, edítelo según sus necesidades.
+- Descargue el [📥 Iniciar-Servidor-Dedicado-Party.bat](../../IW4x/blob/master/Servidor/Iniciar-Servidor-Dedicado-Party.bat) y colóquelo en la carpeta principal del CoD: MW 2, edítelo según sus necesidades.
 - Abra los Puertos TCP y UDP que usted ponga con el comando `net_port` (por ejemplo: `+set net_port "28961"`)
 - Ejecute el **IW4x-Server-Launcher.bat** y listo!
 
@@ -47,6 +47,6 @@ Debe cumplir los siguientes requisitos para poder alojar un servidor en IW4x:
 - Copie su CoD: MW 2 a otra ubicación
 - Extraiga los archivos de IW4x en su carpeta de CoD: MW 2
 - Descargue el [📥 Servidor.cfg](../../IW4x/blob/master/Servidor/main/Servidor.cfg) y colóquelo en la carpeta **players**, edítelo según sus necesidades.
-- Descargue el [📥 IW4x-Server-Launcher.bat](../../IW4x/blob/master/Servidor/IW4x-Server-Launcher.bat) y colóquelo en la carpeta principal del CoD: MW 2, edítelo según sus necesidades.
+- Descargue el [📥 Iniciar-Servidor-Dedicado-Match.bat](../../IW4x/blob/master/Servidor/Iniciar-Servidor-Dedicado-Match.bat) y colóquelo en la carpeta principal del CoD: MW 2, edítelo según sus necesidades.
 - Abra los Puertos TCP y UDP que usted ponga con el comando `net_port` (por ejemplo: `+set net_port "28961"`)
 - Ejecute el **IW4x-Server-Launcher.bat** y listo!
