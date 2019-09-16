@@ -26,25 +26,27 @@ Una Match es un servidor dedicado normal, que utiliza una rotación de mapa, ide
 ## Requisitos
 Debe cumplir los siguientes requisitos para poder alojar un servidor en IW4x:
 - Una conexión a Internet
-- Una instalación limpia de [Call of Duty: Modern Warfare 2](https://store.steampowered.com/app/10180/)
-- [Notepad++](https://notepad-plus-plus.org/) para editar archivos de configuración (u otro programa que no sea Notepad / WordPad)
-- [7-ZIP](https://www.7-zip.org/) para extraer los archivos del cliente (u otro programa)
+- Una instalación limpia de [Call of Duty: Modern Warfare 2](../wiki/Preguntas-frecuentes#cómo-puedo-descargar-cod-mw-2)
+- Tener habilitada la opción de **[Ver la Extensión de los Archivos](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=16&t=27)**
+- [Abrir los puertos](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=17&t=38) necesarios en tu Router.
+- [Notepad++](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=16&t=25) para editar archivos de configuración (u otro programa que no sea Notepad / WordPad)
+- [WinRAR](https://sjsolojuegos.000webhostapp.com/Forum/viewtopic.php?f=13&t=29) para extraer los archivos del cliente (u otro programa)
 - Conocimientos básicos sobre su Sistema Operativo actual
 - Sentido común (en el caso de un servidor público)
 
 ## Instrucciones rápidas para alojar un servidor Party
 - Copie su CoD: MW 2 a otra ubicación
 - Extraiga los archivos de IW4x en su carpeta de CoD: MW 2
-- Descargue el [📥 Party.info](https://github.com/SoyRA/IW4x/blob/master/Servidor/iw4x/Party.info) y colóquelo en la carpeta **iw4x**, edítelo según sus necesidades.
-- Descargue el [📥 Servidor.cfg](https://github.com/SoyRA/IW4x/blob/master/Servidor/main/Servidor.cfg) y colóquelo en la carpeta **players**, edítelo según sus necesidades.
-- Descargue el [📥 IW4x-Server-Launcher.bat](https://github.com/SoyRA/IW4x/blob/master/Servidor/IW4x-Server-Launcher.bat) y colóquelo en la carpeta principal del CoD: MW 2, edítelo según sus necesidades.
+- Descargue el [📥 Party.info](../../IW4x/blob/master/Servidor/iw4x/Party.info) y colóquelo en la carpeta **iw4x**, edítelo según sus necesidades.
+- Descargue el [📥 Servidor.cfg](../../IW4x/blob/master/Servidor/main/Servidor.cfg) y colóquelo en la carpeta **players**, edítelo según sus necesidades.
+- Descargue el [📥 IW4x-Server-Launcher.bat](../../IW4x/blob/master/Servidor/IW4x-Server-Launcher.bat) y colóquelo en la carpeta principal del CoD: MW 2, edítelo según sus necesidades.
 - Abra los Puertos TCP y UDP que usted ponga con el comando `net_port` (por ejemplo: `+set net_port "28961"`)
 - Ejecute el **IW4x-Server-Launcher.bat** y listo!
 
 ## Instrucciones rápidas para alojar un servidor Match
 - Copie su CoD: MW 2 a otra ubicación
 - Extraiga los archivos de IW4x en su carpeta de CoD: MW 2
-- Descargue el [📥 Servidor.cfg](https://github.com/SoyRA/IW4x/blob/master/Servidor/main/Servidor.cfg) y colóquelo en la carpeta **players**, edítelo según sus necesidades.
-- Descargue el [📥 IW4x-Server-Launcher.bat](https://github.com/SoyRA/IW4x/blob/master/Servidor/IW4x-Server-Launcher.bat) y colóquelo en la carpeta principal del CoD: MW 2, edítelo según sus necesidades.
+- Descargue el [📥 Servidor.cfg](../../IW4x/blob/master/Servidor/main/Servidor.cfg) y colóquelo en la carpeta **players**, edítelo según sus necesidades.
+- Descargue el [📥 IW4x-Server-Launcher.bat](../../IW4x/blob/master/Servidor/IW4x-Server-Launcher.bat) y colóquelo en la carpeta principal del CoD: MW 2, edítelo según sus necesidades.
 - Abra los Puertos TCP y UDP que usted ponga con el comando `net_port` (por ejemplo: `+set net_port "28961"`)
 - Ejecute el **IW4x-Server-Launcher.bat** y listo!
