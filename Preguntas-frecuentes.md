@@ -6,14 +6,14 @@
 
 ## ¿Cuales son los DLCs que tiene IW4x?
 El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, como fourDeltaOne) han creado otros "DLCs" para el juego. Para IW4x, desde el DLC 3 es algo único para IW4x (si tienes dichos mapas por otros clientes, puede que no funcionen y debas descargar los que proporciona IW4x).
-- DLC 1: Stimulus Package ([Steam](https://store.steampowered.com/app/10195/) - [IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
-- DLC 2: Resurgence Pack ([Steam](https://store.steampowered.com/app/10196/) - [IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
-- DLC 3: Nuketown ([IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
-- DLC 4: Classics Pack #1 ([IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
-- DLC 5: Classics Pack #2 ([IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
-- DLC 6: Freighter ([IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
-- DLC 7: Resurrection Pack ([IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
-- DLC 8: Recycled Pack ([IW4x/dlc/](https://github.com/SoyRA/IW4x#enlaces-de-iw4x))
+- DLC 1: Stimulus Package ([Steam](https://store.steampowered.com/app/10195/) - [IW4x/dlc/](../../IW4x#enlaces-de-iw4x))
+- DLC 2: Resurgence Pack ([Steam](https://store.steampowered.com/app/10196/) - [IW4x/dlc/](../../IW4x#enlaces-de-iw4x))
+- DLC 3: Nuketown ([IW4x/dlc/](../../IW4x#enlaces-de-iw4x))
+- DLC 4: Classics Pack #1 ([IW4x/dlc/](../../IW4x#enlaces-de-iw4x))
+- DLC 5: Classics Pack #2 ([IW4x/dlc/](../../IW4x#enlaces-de-iw4x))
+- DLC 6: Freighter ([IW4x/dlc/](../../IW4x#enlaces-de-iw4x))
+- DLC 7: Resurrection Pack ([IW4x/dlc/](../../IW4x#enlaces-de-iw4x))
+- DLC 8: Recycled Pack ([IW4x/dlc/](../../IW4x#enlaces-de-iw4x))
 - DLC 9: Necesitas tener los archivos del Modo Individual (SP) para tener este "DLC".
 
 ## ¿Puedo jugar al SP / SO con IW4x?
@@ -29,7 +29,7 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 - iw_dlc7_00.iwd
 - iw_dlc8_00.iwd
 ```
-- Si no tienes un crack ni nada, puedes usar este que fue dado por **IW4x** (y dicen que podes pedir ayuda al respecto en **#support**): [IW4-SP-SO.7z](https://github.com/SoyRA/IW4x/blob/master/Cliente/IW4-SP-SO.7z)
+- Si no tienes un crack ni nada, puedes usar este que fue dado por **IW4x** (y dicen que podes pedir ayuda al respecto en **#support**): [IW4-SP-SO.7z](../../IW4x/blob/master/Cliente/IW4-SP-SO.7z)
   - Requiere que el Puerto 28960 esté abierto (TCP y UDP) para jugar al SO con alguien más.
 
 ## ¿Cómo puedo verificar mis archivos del juego?
@@ -48,7 +48,7 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 - **Opción A**: Si tienes una GPU de NVIDIA, desactiva el [GeForce Experience Share In-game Overlay](https://nvidia.custhelp.com/app/answers/detail/a_id/4228/~/disabling-the-geforce-experience-share-in-game-overlay) (y cualquier otro Overlay como el Discord, Steam, FRAPS, etc.)
 - **Opción B**: Haz click derecho al **iw4x.exe** para seleccionar **Propiedades**, luego ve a **Compatibilidad** y pon el **Modo de compatibilidad** en **Windows 8**
 - **Opción C**: Revierte tu Controlador de Nvidia a la [versión 417.35](https://www.nvidia.com/Download/Find.aspx)
-- **Opción D**: Desactiva **DEP** ejecutando el [Editar-DEP.bat](https://github.com/SoyRA/IW4x/blob/master/Recursos/Editar-DEP.bat) como administrador.
+- **Opción D**: Desactiva **DEP** ejecutando el [Editar-DEP.bat](../../IW4x/blob/master/Recursos/Editar-DEP.bat) como administrador.
 
 ## A veces el juego se crashea, pero no puedo abrir el Administrador de Tareas y debo apagar la PC.
 - Puedes jugar en Modo Ventana, así podrás acceder al Administrador de Tareas. O bien, usar programas como [SuperF4](https://stefansundin.github.io/superf4/).
@@ -121,7 +121,7 @@ Valores de 3 en cada uno significará que hay `3 * 3 / 1 segundo = 9 servidores 
 ### Muy bonito todo...¿y qué opciones tengo al respecto?
 - Abrir el juego y poner en la consola **/addnode waliant.pw**, luego abrir la lista de servidores y probar (recuerda de usar la **Fuente** / **Source** en **Internet** y reiniciar todos los **Filtros** / **Filters** en la lista de servidores).
 - Modificar la cantidad de IPs/Seg que dará la lista de servidores usando los comandos **net_serverFrames** y **net_serverQueryLimit**
-- Mover el archivo **[favourites.json](https://github.com/SoyRA/IW4x/blob/master/Cliente/favourites.json)** y **[nodes.dat](https://github.com/SoyRA/IW4x/blob/master/Cliente/nodes.dat)** a la carpeta **players**. Y tiene dos opciones: Probar buscando por INTERNET, o probar buscando por FAVORITOS.
+- Mover el archivo **[favourites.json](../../IW4x/blob/master/Cliente/favourites.json)** y **[nodes.dat](../../IW4x/blob/master/Cliente/nodes.dat)** a la carpeta **players**. Y tiene dos opciones: Probar buscando por INTERNET, o probar buscando por FAVORITOS.
 - Usar la **[lista de servidores web](https://forums.verum-clutch.com/serverlist/)** (en la pestaña **IW4X SERVERLIST**) y entrar desde ahí (o copiando la IP:Puerto para entrar usando **/connect IP:Puerto**).
 
 Si sigues teniendo problemas, en [esta pregunta](../wiki/Preguntas-frecuentes#por-qu%C3%A9-veo-menos-servidores-que-otros-en-iw4x) se aclara que puede ser porque tu Router es malo para aguantar muchas IPs/Seg o porque tienes alguna opción de seguridad (como Anti-DoS / DDoS) que interfiere (también se dice que algunos miembros lo solucionaron porque tenían una opción para "Permitir paquetes dañados" o algo así).
