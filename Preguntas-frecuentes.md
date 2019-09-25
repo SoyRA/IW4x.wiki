@@ -2,6 +2,7 @@
 - La última versión del juego en [Steam](https://store.steampowered.com/app/10180/) o pedirselo a un amigo con el [Préstamo familiar de Steam](https://store.steampowered.com/promotion/familysharing?l=spanish).
 - Una copia pirata con sus archivos completos y actualizados, como por ejemplo:
   - [WarZone](https://iw4x.tumblr.com/post/161970002284/install-mw) (Inglés - Juego completo + DLC)
+  - [Google Drive](https://drive.google.com/file/d/1wRPdUV-oz9J8DCBgj3RNk2rT_xMiZyIY/view) (Inglés - Juego completo + DLC)
   - [AlterWarez](https://dss0.cc/alterwarez/download/iw4x_full_game.torrent) (Inglés - Juego completo + DLC)
   - [FitGirl Repacks](https://sjsolojuegos.tk/Forum/viewtopic.php?f=11&t=43) (Multilenguaje - Juego completo + DLC)
 
