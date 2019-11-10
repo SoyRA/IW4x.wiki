@@ -121,7 +121,7 @@ Los valores por defecto para estos comandos son de 10 cada uno. Esto significa q
 Valores de 3 en cada uno significará que hay `3 * 3 / 1 segundo = 9 servidores / segundo` solicitados, disminuyendo significativamente la cantidad de conexiones entrantes y ayudando con la lista de servidores.
 
 ### Muy bonito todo...¿y qué opciones tengo al respecto?
-- Abrir el juego y poner en la consola **/addnode waliant.pw**, luego abrir la lista de servidores y probar (recuerda de usar la **Fuente** / **Source** en **Internet** y reiniciar todos los **Filtros** / **Filters** en la lista de servidores).
+- Abrir el juego y poner en la consola **/addnode emosewaj.eu**, luego abrir la lista de servidores y probar (recuerda de usar la **Fuente** / **Source** en **Internet** y reiniciar todos los **Filtros** / **Filters** en la lista de servidores).
 - Modificar la cantidad de IPs/Seg que dará la lista de servidores usando los comandos **net_serverFrames** y **net_serverQueryLimit**
 - Mover el archivo **[favourites.json](../../IW4x/blob/master/Cliente/favourites.json)** y **[nodes.dat](../../IW4x/blob/master/Cliente/nodes.dat)** a la carpeta **players**. Y tiene dos opciones: Probar buscando por INTERNET, o probar buscando por FAVORITOS.
 - Usar la **[lista de servidores web](https://forums.verum-clutch.com/serverlist/)** (en la pestaña **IW4X SERVERLIST**) y entrar desde ahí (o copiando la IP:Puerto para entrar usando **/connect IP:Puerto**).
