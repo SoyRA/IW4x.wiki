@@ -32,7 +32,7 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 - iw_dlc8_00.iwd
 ```
 - Si no tienes un crack ni nada, puedes usar este que fue dado por **IW4x** (y dicen que podes pedir ayuda al respecto en **#support**): [IW4-SP-SO.7z](../../IW4x/blob/master/Cliente/IW4-SP-SO.7z)
-  - Requiere que el Puerto 28960 esté abierto (TCP y UDP) para jugar al SO con alguien más.
+  - Requiere que el Puerto 28961 esté abierto (TCP y UDP) para jugar al SO con alguien más.
 
 ## ¿Cómo puedo verificar mis archivos del juego?
 - Puedes verificar tus archivos del juego mediante un MD5, para esto visita este enlace del Tumblr de IW4x: [Verifying your game files](https://iw4x.tumblr.com/post/176253064559/verifying-your-game-files).
@@ -125,6 +125,7 @@ Valores de 3 en cada uno significará que hay `3 * 3 / 1 segundo = 9 servidores 
 - Modificar la cantidad de IPs/Seg que dará la lista de servidores usando los comandos **net_serverFrames** y **net_serverQueryLimit**
 - Mover el archivo **[favourites.json](../../IW4x/blob/master/Cliente/favourites.json)** y **[nodes.dat](../../IW4x/blob/master/Cliente/nodes.dat)** a la carpeta **players**. Y tiene dos opciones: Probar buscando por INTERNET, o probar buscando por FAVORITOS.
 - Usar la **[lista de servidores web](https://forums.verum-clutch.com/serverlist/)** (en la pestaña **IW4X SERVERLIST**) y entrar desde ahí (o copiando la IP:Puerto para entrar usando **/connect IP:Puerto**).
+  - También puedes entrar a [Emosewaj - Status](https://emosewaj.eu/status) para revisar cuantos servidores, jugadores y bots hay en el juego (te servirá para saber cuantos servidores te estás perdiendo en tu lista).
 
 Si sigues teniendo problemas, en [esta pregunta](../wiki/Preguntas-frecuentes#por-qu%C3%A9-veo-menos-servidores-que-otros-en-iw4x) se aclara que puede ser porque tu Router es malo para aguantar muchas IPs/Seg o porque tienes alguna opción de seguridad (como Anti-DoS / DDoS) que interfiere (también se dice que algunos miembros lo solucionaron porque tenían una opción para "Permitir paquetes dañados" o algo así).
 
