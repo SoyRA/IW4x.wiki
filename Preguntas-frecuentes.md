@@ -1,13 +1,19 @@
 ## ¿Cómo puedo descargar CoD: MW 2?
 - La última versión del juego en [Steam](https://store.steampowered.com/app/10180/) o pedirselo a un amigo con el [Préstamo familiar de Steam](https://store.steampowered.com/promotion/familysharing?l=spanish).
 - Una copia pirata con sus archivos completos y actualizados, como por ejemplo:
-  - [WarZone](https://iw4x.tumblr.com/post/161970002284/install-mw) (Inglés - Juego completo + DLC)
-  - [Google Drive](https://drive.google.com/file/d/1wRPdUV-oz9J8DCBgj3RNk2rT_xMiZyIY/view) (Inglés - Juego completo + DLC)
-  - [AlterWarez](https://dss0.cc/alterwarez/download/iw4x_full_game.torrent) (Inglés - Juego completo + DLC)
-  - [FitGirl Repacks](https://sjsolojuegos.tk/Forum/viewtopic.php?f=11&t=43) (Multilenguaje - Juego completo + DLC)
+  - [WarZone](https://iw4x.tumblr.com/post/161970002284/install-mw) (Inglés - Juego completo + DLC 1 y 2)
+  - [Google Drive](https://drive.google.com/file/d/1wRPdUV-oz9J8DCBgj3RNk2rT_xMiZyIY/view) (Inglés - Juego completo + DLC 1 a 9 + IW4x)
+  - [Google Drive](https://drive.google.com/file/d/1zZy_WkltBVdXr9hDqxj_Iuqs3bF1ZWmg/view) (Inglés - Juego completo + DLC 1 a 9 + IW4x)
+  - [Google Drive](https://drive.google.com/file/d/1zBO9WKclNWuwX0-VPe5I_CdDJqzI-d52/view) (Inglés - Juego completo + DLC 1 a 9 + IW4x)
+  - [AlterWarez](https://dss0.cc/alterwarez/download/iw4x_full_game.torrent) (Inglés - Juego completo + DLC 1 a 9 + IW4x)
+  - [FitGirl Repacks](https://sjsolojuegos.tk/Forum/viewtopic.php?f=11&t=43) (Multilenguaje - Juego completo + DLC 1 y 2)
 
 ## ¿Cuales son los DLCs que tiene IW4x?
 El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, como fourDeltaOne) han creado otros "DLCs" para el juego. Para IW4x, desde el DLC 3 es algo único para IW4x (si tienes dichos mapas por otros clientes, puede que no funcionen y debas descargar los que proporciona IW4x).
+- **Todo En Uno**
+  - [Google Drive](https://drive.google.com/file/d/1d7mpdtyZdCiS4Trf_XHhU1Wxfpa22kYM/view) (DLC 1 a 9)
+  - [Google Drive](https://drive.google.com/file/d/1Kb_bD-Tdguy75On2D2jN5Xvo1yo5zhIT/view) (DLC 1 a 9)
+  - [AlterWarez](https://dss0.cc/alterwarez/download/iw4x_dlcs.torrent) (DLC 1 a 9)
 - DLC 1: Stimulus Package ([Steam](https://store.steampowered.com/app/10195/) - [IW4x/dlc/](../../IW4x#enlaces-de-iw4x))
 - DLC 2: Resurgence Pack ([Steam](https://store.steampowered.com/app/10196/) - [IW4x/dlc/](../../IW4x#enlaces-de-iw4x))
 - DLC 3: Nuketown ([IW4x/dlc/](../../IW4x#enlaces-de-iw4x))
