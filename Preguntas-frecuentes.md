@@ -1,11 +1,15 @@
 ## ¿Cómo puedo descargar CoD: MW 2?
-- La última versión del juego en [Steam](https://store.steampowered.com/app/10180/) o pedirselo a un amigo con el [Préstamo familiar de Steam](https://store.steampowered.com/promotion/familysharing?l=spanish).
-- Una copia pirata con sus archivos completos y actualizados, como por ejemplo:
+- Comprandolo en [Steam](https://store.steampowered.com/app/10180/) o pedirselo a un amigo con el [Préstamo familiar de Steam](https://store.steampowered.com/promotion/familysharing?l=spanish).
+- Descargando una copia pirata con sus archivos completos y actualizados, como por ejemplo:
   - [WarZone](https://iw4x.tumblr.com/post/161970002284/install-mw) (Inglés - Juego completo + DLC 1 y 2)
   - [Google Drive](https://drive.google.com/file/d/1wRPdUV-oz9J8DCBgj3RNk2rT_xMiZyIY/view) (Inglés - Juego completo + DLC 1 a 9 + IW4x)
   - [Google Drive](https://drive.google.com/file/d/1zZy_WkltBVdXr9hDqxj_Iuqs3bF1ZWmg/view) (Inglés - Juego completo + DLC 1 a 9 + IW4x)
   - [Google Drive](https://drive.google.com/file/d/1zBO9WKclNWuwX0-VPe5I_CdDJqzI-d52/view) (Inglés - Juego completo + DLC 1 a 9 + IW4x)
   - [AlterWarez](https://dss0.cc/alterwarez/download/iw4x_full_game.torrent) (Inglés - Juego completo + DLC 1 a 9 + IW4x)
+  - [Google Drive](https://drive.google.com/file/d/1fDMeUiPmZn3kbUZpto936CKkL4jDY3Ja/view) (Español - Juego Completo + DLC 1 a 9 + CoD-MOD (SP / SO) + IW4x)
+  - [Google Drive](https://drive.google.com/file/d/1aup80Hx8shVpm_xuHhVOSn_oC12oHDCp/view) (Español - Juego Completo + DLC 1 a 9 + CoD-MOD (SP / SO) + IW4x)
+  - [Google Drive](https://drive.google.com/file/d/1nWZ5aZ7xxuskx8mfPrykgHEjbssBHiOo/view) (Español - Juego Completo + DLC 1 a 9 + CoD-MOD (SP / SO) + IW4x)
+  - [Google Drive](https://drive.google.com/file/d/1kg9N_w5k2EsYWW-hmJibiDWHK9CestF4/view) (Español - Juego Completo + DLC 1 a 9 + CoD-MOD (SP / SO) + IW4x)
   - [FitGirl Repacks](https://sjsolojuegos.tk/Forum/viewtopic.php?f=11&t=43) (Multilenguaje - Juego completo + DLC 1 y 2)
 
 ## ¿Cuales son los DLCs que tiene IW4x?
@@ -37,8 +41,9 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 - iw_dlc7_00.iwd
 - iw_dlc8_00.iwd
 ```
-- Si no tienes un crack ni nada, puedes usar este que fue dado por **IW4x** (y dicen que podes pedir ayuda al respecto en **#support**): [IW4-SP-SO.7z](../../IW4x/blob/master/Cliente/IW4-SP-SO.7z)
+- Si no tienes un crack ni nada, puedes usar el proyecto **CoD-MOD** (pese a ser externo a IW4x, puedes pedir ayuda al respecto en su Discord, en el canal **#support**): [IW4-SP-SO.7z](../../IW4x/blob/master/Cliente/IW4-SP-SO.7z)
   - Requiere que el Puerto 28961 esté abierto (TCP y UDP) para jugar al SO con alguien más.
+    - Al usar este proyecto, no necesitarás quitar los **.iwd** que se te mencionan arriba.
 
 ## ¿Cómo puedo verificar mis archivos del juego?
 - Puedes verificar tus archivos del juego mediante un MD5, para esto visita este enlace del Tumblr de IW4x: [Verifying your game files](https://iw4x.tumblr.com/post/176253064559/verifying-your-game-files).
