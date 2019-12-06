@@ -60,8 +60,9 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 ## Inicio el juego pero la pantalla está en negro ¿Qué hago?
 - **Opción A**: Si tienes una GPU de NVIDIA, desactiva el [GeForce Experience Share In-game Overlay](https://nvidia.custhelp.com/app/answers/detail/a_id/4228/~/disabling-the-geforce-experience-share-in-game-overlay) (y cualquier otro Overlay como el Discord, Steam, FRAPS, etc.)
 - **Opción B**: Haz click derecho al **iw4x.exe** para seleccionar **Propiedades**, luego ve a **Compatibilidad** y pon el **Modo de compatibilidad** en **Windows 8**
-- **Opción C**: Revierte tu Controlador de Nvidia a la [versión 417.35](https://www.nvidia.com/Download/Find.aspx)
+- **Opción C**: Inicia el juego en modo ventana editando tu `players\iw4x_config.cfg`, busca `seta r_fullscreen "1"` y ponglo en `"0"`.
 - **Opción D**: Desactiva **DEP** ejecutando el [Editar-DEP.bat](../../IW4x/blob/master/Recursos/Editar-DEP.bat) como administrador.
+- **Opción E**: Revierte tu Controlador de Nvidia a la [versión 417.35](https://www.nvidia.com/Download/Find.aspx)
 
 ## A veces el juego se crashea, pero no puedo abrir el Administrador de Tareas y debo apagar la PC.
 - Puedes jugar en Modo Ventana, así podrás acceder al Administrador de Tareas. O bien, usar programas como [SuperF4](https://stefansundin.github.io/superf4/).
