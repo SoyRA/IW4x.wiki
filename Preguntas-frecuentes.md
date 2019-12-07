@@ -52,6 +52,24 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 - Esto es debido a que IW4x tiene problemas de compatibilidad con Windows 7. Hay varias opciones posibles, para esto visita este enlace del Tumblr de IW4x: [Windows 7: Fatal Error](https://iw4x.tumblr.com/post/166171864664/fatal-error)
   - También puede ser que tu Antivirus este bloqueando IW4x, así que añade toda la carpeta del juego a la lista blanca.
 
+## Fatal error (0xC0000005)
+- **Descripción del problema**
+  - Este es un problema raro que hace que el juego se detenga, parece estar relacionado con el **UPnP** de tu Router.
+- **Soluciones**
+  - Desactivar **UPnP** en tu Router (consulte la documentación de su ISP sobre cómo acceder al panel web de su Router).
+  - Actualizar el Firmware de tu Router (el Firmware obsoleto puede ser la causa).
+  - Simplemente reiniciar tu Router puede resolver el problema.
+
+## Fatal error (0xC0000007b)
+- **Descripción del problema**
+  - Este error puede tener muchas causas, algunas de ellas incluyen Antivirus o que las DLLs están dañadas.
+- **Soluciones**
+  - Descargue y ejecute el siguiente programa (Instala / Repara): [All in One Runtimes](https://www.computerbase.de/downloads/systemtools/all-in-one-runtimes/)
+  - Desactiva tu Antivirus o añade a IW4x a la lista de excepciones.
+  - Si tu Windows no está actualizado, asegúrate de actualizarlo.
+  - Como último recurso, una instalación limpia de Windows puede ayudar.
+    * Pero no olvides que necesitarás actualizar tu Windows con Windows Update, instalar las Librerías necesarias, etc.
+
 ## Me aparece un mensaje diciendo "Out of memory error" ¿Qué hago?
 - **Opción A**: Elimina tu carpeta **players** (o tú **iw4x_config.cfg**), y al momento de configurar los gráficos de tu juego: pon todo lo más bajo posible.
 - **Opción B**: Abre un **cmd.exe** como administrador, escribe **bcdedit /set IncreaseUserVa 3072** y reinicia tu PC (si el problema persiste, puedes eliminar esta modificación escribiendo **bcdedit /deletevalue IncreaseUserVa**).
