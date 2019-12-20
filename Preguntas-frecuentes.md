@@ -48,6 +48,28 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 ## ¿Cómo puedo verificar mis archivos del juego?
 - Puedes verificar tus archivos del juego mediante un MD5, para esto visita este enlace del Tumblr de IW4x: [Verifying your game files](https://iw4x.tumblr.com/post/176253064559/verifying-your-game-files).
 
+## ¿Cómo puedo abrir y usar la consola?
+- **Abir la Consola**
+  - Una vez que hayas abierto el juego y estés en el menú principal:
+    - Pulsa la tecla <kbd>^</kbd> si tu teclado es QWERTZ.
+    - Pulsa la tecla <kbd>~</kbd> si tu teclado es QWERTY (US).
+    - Pulsa la tecla <kbd>'</kbd> si tu teclado es QWERTY (UK).
+      - En la mayoría de teclados, es [la tecla arriba del TAB / debajo del ESC](https://images2.imgbox.com/86/13/FxvvV4lo_o.jpg). :P
+- **Abrir la Consola Completa**
+  - Lo mismo de arriba, pero tendrás que pulsar <kbd>Shift</kbd> + <kbd>Tilde</kbd>.
+    - O <kbd>Shift</kbd> + <kbd>XXX</kbd> (la tecla con la que abriste la consola).
+- **Escribir comandos**
+  - Si estás dentro de una partida, deberás escribir primero `/` (o también `\`) seguido del comando que quieras (por ejemplo, `/cg_fov 80`) y luego pulsar le tecla <kbd>Entrar</kbd>.
+    - Si no lo haces, se enviará lo que hayas escrito al chat (donde todos lo podrán leer) y el comando no se aplicará.
+  - Si no estás dentro de una partida, no estás obligado a escribir primero `/`  (o también `\`). :P 
+- **Mostrar comandos parecidos**
+  - Si escribes `cg` verás que te dice *253 matches (too many to show here)*, abre la **Consola Completa** y pulsa la tecla <kbd>TAB</kbd>. Verás que te aparecerán todos los comandos que tengan `cg` en cualquier parte.
+- **Autocompletar comandos**
+  - Si escribes `iw` (u otro comando parcialmente, como `cg_fo`) verás que te aparecen pocos comandos parecidos. Si pulsas la tecla <kbd>TAB</kbd>, se autocompletará el comando (y si sigues pulsando dicha tecla, se cambiará por el siguiente).
+- **Otros atajos de teclado**
+  - Si has enviado varios comandos, puedes volver a uno tocando las teclas de <kbd>Subir</kbd> / <kbd>Bajar</kbd> (las flechitas).
+  - En la Consola Completa, puedes subir/bajar usando la Rueda del Ratón o las teclas <kbd>Re Rág</kbd> / <kbd>Av Pág</kbd>.
+
 ## Me aparece un mensaje diciendo "Faltal Error" / "Fatal Error 0x########" ¿Qué hago?
 - Esto es debido a que IW4x tiene problemas de compatibilidad con Windows 7. Hay varias opciones posibles, para esto visita este enlace del Tumblr de IW4x: [Windows 7: Fatal Error](https://iw4x.tumblr.com/post/166171864664/fatal-error)
   - También puede ser que tu Antivirus este bloqueando IW4x, así que añade toda la carpeta del juego a la lista blanca.
