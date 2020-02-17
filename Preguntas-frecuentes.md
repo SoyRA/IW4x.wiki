@@ -10,6 +10,7 @@
   - [Google Drive](https://drive.google.com/file/d/1aup80Hx8shVpm_xuHhVOSn_oC12oHDCp/view) (Español - Juego Completo + DLC 1 a 9 + CoD-MOD (SP / SO) + IW4x)
   - [Google Drive](https://drive.google.com/file/d/1nWZ5aZ7xxuskx8mfPrykgHEjbssBHiOo/view) (Español - Juego Completo + DLC 1 a 9 + CoD-MOD (SP / SO) + IW4x)
   - [Google Drive](https://drive.google.com/file/d/1kg9N_w5k2EsYWW-hmJibiDWHK9CestF4/view) (Español - Juego Completo + DLC 1 a 9 + CoD-MOD (SP / SO) + IW4x)
+  - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EVNAkUkQZE5AhPhN3WuKLQUBd4H8eQj_VQmi89iufa0mXA?e=qlO3OM) (Español - Juego Completo + DLC 1 a 9 + CoD-MOD (SP / SO) + IW4x)
   - [FitGirl Repacks](https://sjsolojuegos.tk/Forum/viewtopic.php?f=11&t=43) (Multilenguaje - Juego completo + DLC 1 y 2)
 
 ## ¿Cuales son los DLCs que tiene IW4x?
