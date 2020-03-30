@@ -14,35 +14,28 @@ El objetivo de esta modificación es terminar - a nuestro entender - el desarrol
 - Y mucho más....
 
 ## Guía de instalación de IW4x
-Puedes ver la guía para instalar IW4x en el Cliente [aquí](../wiki/Cliente).
-
-Puedes ver la guía para instalar IW4x en el Servidor [aquí](../wiki/Servidor).
+- [Como instalar IW4x en el Cliente (Windows)](../wiki/Cliente)
+- [Como instalar IW4x en el Servidor (Windows)](../wiki/Servidor)
 
 ## Pedir ayuda
-Puedes pedir ayuda en el [Discord](https://discord.gg/sKeVmR3) de IW4x (debes hacerlo en Inglés, salvo en el canal #regional que puedes hacerlo en Español y cualquier otro idioma).
-
-Siempre que pidas ayuda, trata de ser lo más explicativo / detallista posible. No es lo mismo entrar y decir "Dejo de funcionar"; que decir "Apenas abro el iw4x.exe se queda en negro la ventana y me dice que ha dejado de funcionar".
-* Decir el error que tienes
-* Explicar los pasos que has hecho hasta llegar al error que tienes
-* Compartir una captura de pantalla del error que tienes (o un vídeo)
+- Puedes pedir ayuda en el [Discord de IW4x](../blob/master/README.md#enlaces-de-iw4x).
+  - Debes hacerlo en Inglés, salvo en el canal #regional que puedes hacerlo en Español.
+- Siempre que pidas ayuda, trata de ser lo más explicativo / detallista posible. No es lo mismo entrar y decir **Dejo de funcionar**; que decir **Apenas abro el iw4x.exe se queda en negro la ventana y me dice que ha dejado de funcionar**.
+  - Decir el error que tienes
+  - Explicar los pasos que has hecho hasta llegar al error que tienes
+  - Compartir una captura de pantalla del error que tienes (o un vídeo)
 
 ## Reportar un fallo (bug)
-Puedes reportar un fallo en el [Discord](https://discord.gg/sKeVmR3) de IW4x (debes hacerlo en Inglés, salvo en el canal #regional que puedes hacerlo en Español y cualquier otro idioma).
-
-* Tipo: Multijugador / Servidor Dedicado
-* Descripción: La descripción del fallo va aquí.
-* Pasos necesarios para reproducirse: La información sobre cómo reproducir el fallo va aquí. Por favor, hágalo lo más detallado posible.
-* Crashdump: Link de tu crashdump (en caso de tener uno).
-* Foto/Vídeo: Añade una captura de pantalla (o un vídeo) del fallo.
-
+- Puedes reportar un fallo en el [Discord o Repositorio de IW4x](../blob/master/README.md#enlaces-de-iw4x).
+  - Debes hacerlo en Inglés.
 ```
-- Tipo:
-- Descripción:
-- Pasos necesarios para reproducirse:
-- Crashdump:
-- Foto/Vídeo:
+- Tipo: Multijugador / Servidor Dedicado
+- Descripción: La descripción del fallo va aquí.
+- Pasos necesarios para reproducirse: La información sobre cómo reproducir el fallo va aquí. Por favor, hágalo lo más detallado posible.
+- Crashdump: Link de tu crashdump (en caso de tener uno).
+- Foto/Vídeo: Añade una captura de pantalla (o un vídeo) del fallo.
 ```
 
 ## Lista de Cambios
 - Si quieres ver información de todas (o casi todas) las versiones que tuvo IW4x, puedes visitar el siguiente enlace:
-- [IW4x's Changelog](../wiki/IW4x's-Changelog)
+  - [IW4x's Changelog](../wiki/IW4x's-Changelog)
