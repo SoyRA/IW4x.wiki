@@ -42,7 +42,7 @@ El DLC 1 y 2 son originales de CoD: MW 2, pero la comunidad (u otros proyectos, 
 - iw_dlc7_00.iwd
 - iw_dlc8_00.iwd
 ```
-- Si no tienes un crack ni nada, puedes usar el proyecto **[CoD-MOD](../wiki/CoD-MOD)** (pese a ser externo a IW4x, puedes pedir ayuda al respecto en su Discord, en el canal **#support**): [IW4-SP-SO.7z](../../IW4x/blob/master/Cliente/IW4-SP-SO.7z)
+- Si no tienes un crack ni nada, puedes usar el proyecto **[CoD-MOD](../wiki/CoD-MOD)** (pese a ser externo a IW4x, puedes pedir ayuda al respecto en su Discord).
   - Requiere que el Puerto 28960 esté abierto (TCP y UDP) para jugar al SO con alguien más.
     - Al usar este proyecto, no necesitarás quitar los **.iwd** que se te mencionan arriba.
 
@@ -176,7 +176,6 @@ Valores de 3 en cada uno significará que hay `3 * 3 / 1 segundo = 9 servidores 
 ### Muy bonito todo...¿y qué opciones tengo al respecto?
 - Abrir el juego y poner en la consola **/addnode emosewaj.eu**, luego abrir la lista de servidores y probar (recuerda de usar la **Fuente** / **Source** en **Internet** y reiniciar todos los **Filtros** / **Filters** en la lista de servidores).
 - Modificar la cantidad de IPs/Seg que dará la lista de servidores usando los comandos **net_serverFrames** y **net_serverQueryLimit**
-- Mover el archivo **[favourites.json](../../IW4x/blob/master/Cliente/favourites.json)** y **[nodes.dat](../../IW4x/blob/master/Cliente/nodes.dat)** a la carpeta **players**. Y tiene dos opciones: Probar buscando por INTERNET, o probar buscando por FAVORITOS.
 - Usar la **[lista de servidores web](https://forums.verum-clutch.com/serverlist/)** (en la pestaña **IW4X SERVERLIST**) y entrar desde ahí (o copiando la IP:Puerto para entrar usando **/connect IP:Puerto**).
   - También puedes entrar a [Emosewaj - Status](https://emosewaj.eu/status) para revisar cuantos servidores, jugadores y bots hay en el juego (te servirá para saber cuantos servidores te estás perdiendo en tu lista).
 
