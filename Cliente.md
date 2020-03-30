@@ -1,19 +1,20 @@
-Aquí puede encontrar la configuración específica del cliente.
+## Requisitos
+- **Lee antes de hacer, así no cometerás errores.**
+- Conexión a Internet (no se requiere para una LAN física).
+- Una copia del **[Call of Duty: Modern Warfare 2](../wiki/Preguntas-frecuentes#cómo-puedo-descargar-cod-mw-2)**.
+  - Los DLCs no son obligatorios, a menos que quieras jugar algo de un DLC.
+- Permitir `iw4x.exe` en el **Firewall de Windows** (y en cualquier otro Firewall que tengas en uso).
 
-## Instalación
-Tienes que cumplir los siguientes requisitos para jugar IW4x:
-- Una conexión a Internet
-- Una instalación limpia de [Call of Duty: Modern Warfare 2](../wiki/Preguntas-frecuentes#cómo-puedo-descargar-cod-mw-2)
+### Aviso
+- Tener múltiples cliente en la misma carpeta puede causar muchas fallos. 👀
 
-Para instalar IW4x siga las siguientes instrucciones:
-- Copie la carpeta del juego a una ubicación diferente
-- Descargue el **Updater.exe** o el archivo **.zip** de nuestro [sitio web](../../IW4x#enlaces-de-iw4x). Utilice los Mirrors si desea obtener la máxima velocidad de descarga (y en caso de no estar usando Tor como Navegador).
-  - Updater: Copie el Updater.exe a la carpeta del juegos e inicie el mismo.
-  - ZIP: Extraiga el archivo .zip directamente en su carpeta del juego.
-- Inicie el juego con el **iw4x.exe**
-
-
-**Tener múltiples cliente en la misma carpeta puede causar muchas fallos.** 👀
+## Proceso de Instalación
+1. Descargar e instalar el **[Juego Base](../wiki/Preguntas-frecuentes#cómo-puedo-descargar-cod-mw-2)**.
+    - Quizás debas instalar manualmente el **Visual C++ 2005 SP1 Redistributable** (`vcredist_x86.exe`) y **DirectX** (`DXSETUP.exe`) desde la carpeta **[Redist](https://drive.google.com/file/d/1eEIEWSUQqDMOwOAKWEJ4VFbyK0cHiW9w/view)**.
+2. Ve a donde tienes el juego base (`\steamapps\common\Call of Duty Modern Warfare 2`) y copiá toda la carpeta. Luego pégala en otro lugar.
+    - Una ruta simple, como: `C:\Juegos\CoD MW 2` Aquí es donde instalarás todo (paso 3 en adelante).
+3. Descarga el **[IW4x (v0.6.0)](https://drive.google.com/file/d/1nNDDtvl6HZ-Oe4OAL-g3MtmxhLouJKB1/view)** y extraer su contenido en la carpeta del juego.
+4. Inicia `iw4x.exe` y listo, disfruta del juego!
 
 ## Parámetros de línea de comandos
 Estos son los parámetros de la línea de comandos relacionados con el cliente.
