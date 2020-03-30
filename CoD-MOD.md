@@ -37,7 +37,7 @@
 
 ## Instalación / Utilización
 - Compile y ponga el `d3d9.dll` en la carpeta del CoD: MW 2.
-  - Oh bien, descargue el [IW4-SP-SO.7z](../../IW4x/blob/master/Cliente/IW4-SP-SO.7z) y extrae los 3 archivos en la carpeta del CoD: MW 2.
+  - Oh bien, descargue el [CoD-MOD-31337.zip](../../IW4x/blob/master/Cliente/CoD-MOD-31337.zip) y extrae los 3 archivos en la carpeta del CoD: MW 2.
 - Los archivos modificados de su elección deben ser puestos en sus respectivas carpetas dentro de la nueva carpeta de datos que se crea automáticamente por el `.dll`.
   - Algunos ejemplos:
     - `CoD MW 2\spdata\english\localizedstrings\example.str`
