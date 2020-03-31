@@ -2,15 +2,15 @@
 - Comprandolo en [Steam](https://store.steampowered.com/app/10180/) o pedirselo a un amigo con el [Préstamo familiar de Steam](https://store.steampowered.com/promotion/familysharing?l=spanish).
 - Descargando una copia pirata con sus archivos completos y actualizados, como por ejemplo:
   - [WarZone](https://iw4x.tumblr.com/post/161970002284/install-mw) (Inglés - Juego completo + DLC 1 y 2)
-  - [Google Drive](https://drive.google.com/file/d/1wRPdUV-oz9J8DCBgj3RNk2rT_xMiZyIY/view) (Inglés - Juego completo + DLC 1 a 9 + IW4x)
-  - [Google Drive](https://drive.google.com/file/d/1zZy_WkltBVdXr9hDqxj_Iuqs3bF1ZWmg/view) (Inglés - Juego completo + DLC 1 a 9 + IW4x)
-  - [Google Drive](https://drive.google.com/file/d/1zBO9WKclNWuwX0-VPe5I_CdDJqzI-d52/view) (Inglés - Juego completo + DLC 1 a 9 + IW4x)
   - [AlterWarez](https://dss0.cc/alterwarez/download/iw4x_full_game.torrent) (Inglés - Juego completo + DLC 1 a 9 + IW4x)
-  - [Google Drive](https://drive.google.com/file/d/1fDMeUiPmZn3kbUZpto936CKkL4jDY3Ja/view) (Español - Juego Completo + DLC 1 a 9 + CoD-MOD (SP / SO) + IW4x)
-  - [Google Drive](https://drive.google.com/file/d/1aup80Hx8shVpm_xuHhVOSn_oC12oHDCp/view) (Español - Juego Completo + DLC 1 a 9 + CoD-MOD (SP / SO) + IW4x)
-  - [Google Drive](https://drive.google.com/file/d/1nWZ5aZ7xxuskx8mfPrykgHEjbssBHiOo/view) (Español - Juego Completo + DLC 1 a 9 + CoD-MOD (SP / SO) + IW4x)
-  - [Google Drive](https://drive.google.com/file/d/1kg9N_w5k2EsYWW-hmJibiDWHK9CestF4/view) (Español - Juego Completo + DLC 1 a 9 + CoD-MOD (SP / SO) + IW4x)
-  - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EVNAkUkQZE5AhPhN3WuKLQUBd4H8eQj_VQmi89iufa0mXA?e=qlO3OM) (Español - Juego Completo + DLC 1 a 9 + CoD-MOD (SP / SO) + IW4x)
+  - [Google Drive](https://drive.google.com/file/d/1wRPdUV-oz9J8DCBgj3RNk2rT_xMiZyIY/view) (Inglés - Juego completo + DLC 1 a 9 + IW4x)
+    - [Mirror 1](https://drive.google.com/file/d/1zZy_WkltBVdXr9hDqxj_Iuqs3bF1ZWmg/view) - [Mirror 2](https://drive.google.com/file/d/1zBO9WKclNWuwX0-VPe5I_CdDJqzI-d52/view)
+  - [Google Drive](https://drive.google.com/file/d/1fDMeUiPmZn3kbUZpto936CKkL4jDY3Ja/view) (Español - Juego Completo + DLC 1 a 9 + CoD-MOD + IW4x)
+    - [Mirror 1](https://drive.google.com/file/d/1aup80Hx8shVpm_xuHhVOSn_oC12oHDCp/view) - [Mirror 2](https://drive.google.com/file/d/1nWZ5aZ7xxuskx8mfPrykgHEjbssBHiOo/view) - [Mirror 3](https://drive.google.com/file/d/1kg9N_w5k2EsYWW-hmJibiDWHK9CestF4/view)
+  - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EVNAkUkQZE5AhPhN3WuKLQUBd4H8eQj_VQmi89iufa0mXA?e=qlO3OM) (Español - Juego Completo + DLC 1 a 9 + CoD-MOD + IW4x)
+    - [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EdX7byujTpJEr3C5hIM3WjIB7MSbUjx8-la0phAyvQzxBw?e=XDWU3F) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ETNIDZOcgFlJsvz3lwtfHF4BjQJzF4yDpn1p7lUvcqRgqA?e=veBy3Q) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EUoBxCwmCt1LksEJrfI5CuUB_f3I4qjFZ-39ibFNFPvzkw?e=RaJJcy)
+  - [Google Drive](https://drive.google.com/file/d/13TNDOSYO_cil2syFaf8rMd95wE3EmIGy/view) (Español - Juego Completo + DLC 1 y 2)
+    - [Mirror 1](https://drive.google.com/file/d/1m-1TH8RMCtzK9k9N4lV6b3xE9uWi9QM8/view) - [Mirror 2](https://drive.google.com/file/d/1JeD0ZsqB6Ey4xTFO8zoroiavyycNeLFh/view) - [Mirror 3](https://drive.google.com/file/d/14OOO17cqw6oI-hJWIl8lJRreD0BhXHVz/view) - Basado en la última versión en Steam.
   - [FitGirl Repacks](https://sjsolojuegos.tk/Forum/viewtopic.php?f=11&t=43) (Multilenguaje - Juego completo + DLC 1 y 2)
 
 ## ¿Cuales son los DLCs que tiene IW4x?
