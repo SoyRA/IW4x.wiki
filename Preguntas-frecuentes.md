@@ -11,6 +11,8 @@
     - [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EdX7byujTpJEr3C5hIM3WjIB7MSbUjx8-la0phAyvQzxBw?e=XDWU3F) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/ETNIDZOcgFlJsvz3lwtfHF4BjQJzF4yDpn1p7lUvcqRgqA?e=veBy3Q) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EUoBxCwmCt1LksEJrfI5CuUB_f3I4qjFZ-39ibFNFPvzkw?e=RaJJcy)
   - [Google Drive](https://drive.google.com/file/d/13TNDOSYO_cil2syFaf8rMd95wE3EmIGy/view) (Español - Juego Completo + DLC 1 y 2)
     - [Mirror 1](https://drive.google.com/file/d/1m-1TH8RMCtzK9k9N4lV6b3xE9uWi9QM8/view) - [Mirror 2](https://drive.google.com/file/d/1JeD0ZsqB6Ey4xTFO8zoroiavyycNeLFh/view) - [Mirror 3](https://drive.google.com/file/d/14OOO17cqw6oI-hJWIl8lJRreD0BhXHVz/view) - Basado en la última versión en Steam.
+  - [OneDrive](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EY1v-UCsXIBLuaSusQ_7kUcBYPZllNd9B38tbXs-S-ONvA?e=VOxOyb) (Español - Juego Completo + DLC 1 y 2)
+    - [Mirror 1](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/Eal59pCt5RJCujpEe7HAfgsBS5rREpUi5K5RQOBwiVKTQw?e=rEoKI7) - [Mirror 2](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/Ef6RwqRD_u9FuYjkGxOd_kUBf7SvQXwSWMu20aU5a-fr6Q?e=xHdg6y) - [Mirror 3](https://jxjjxy-my.sharepoint.com/:u:/g/personal/fmv3wy7z_t_odmail_cn/EaN6qOI3w4pFmPUTGf3ZzNgBUfUBA1FXEz2G9NP3C4A2pw?e=3fRZdD) - Basado en la última versión en Steam.
   - [FitGirl Repacks](https://sjsolojuegos.tk/Forum/viewtopic.php?f=11&t=43) (Multilenguaje - Juego completo + DLC 1 y 2)
 
 ## ¿Cuales son los DLCs que tiene IW4x?
