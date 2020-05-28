@@ -2,7 +2,6 @@
   - [Características principales](../wiki#caracter%C3%ADsticas-principales)
   - [Guía de instalación de IW4x](../wiki#gu%C3%ADa-de-instalaci%C3%B3n-de-iw4x)
   - [Pedir ayuda](../wiki#pedir-ayuda)
-  - [Reportar un fallo (bug)](../wiki#reportar-un-fallo-bug)
   - [Lista de Cambios](../wiki#lista-de-cambios)
 - [General](../wiki/General)
   - [Estructura de carpetas](../wiki/General#estructura-de-carpetas)
