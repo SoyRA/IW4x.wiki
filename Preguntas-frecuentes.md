@@ -220,7 +220,7 @@ Los valores por defecto para estos comandos son de 10 cada uno. Esto significa q
 Valores de 3 en cada uno significará que hay `3 * 3 / 1 segundo = 9 servidores / segundo` solicitados, disminuyendo significativamente la cantidad de conexiones entrantes y ayudando con la lista de servidores.
 
 ### Muy bonito todo...¿y qué opciones tengo al respecto?
-- Revisar [Baja cantidad de servidores](XXX) y [No hay servidores](XXX).
+- Revisar [Baja cantidad de servidores](../wiki/Solución-de-Problemas#baja-cantidad-de-servidores) y [No hay servidores](../wiki/Solución-de-Problemas#no-hay-servidores).
 - Usar la **[lista de servidores web](https://forums.verum-clutch.com/serverlist/)** (en la pestaña **IW4X SERVERLIST**) y entrar desde ahí (o copiando la IP:Puerto para entrar usando `connect IP:Puerto`).
   - También puedes entrar a [Emosewaj - Status](https://emosewaj.eu/status) para revisar cuantos servidores, jugadores y bots hay en el juego (te servirá para saber cuantos servidores te estás perdiendo en tu lista).
 - Si sigues teniendo problemas, en [esta pregunta](../wiki/Preguntas-frecuentes#por-qu%C3%A9-veo-menos-servidores-que-otros-en-iw4x) se aclara que puede ser porque tu Router es malo para aguantar muchas IPs/Seg o porque tienes alguna opción de seguridad (como Anti-DoS / DDoS) que interfiere.
