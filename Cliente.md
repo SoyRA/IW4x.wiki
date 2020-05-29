@@ -8,7 +8,7 @@
 ### Aviso
 - 🎥 He creado un **vídeo tutorial**, quizás te sea de gran ayuda: [CoD-MOD + IW4x : Descarga e Instalación de Modern Warfare 2 - YouTube](https://www.youtube.com/watch?v=G063eBJ2_mM)
   - El vídeo se hace como si no tenés nada, donde te tocará descargar e instalar el juego base y se te enseñará a como instalar CoD-MOD e IW4x, jugar en Solo, Crear y Unirte a las Partidas, etc.
-- IW4x no edita tus archivos del juego, así que puedes [tener el juego de Steam y IW4x en la misma carpeta](../wiki/Preguntas-frecuentes#puedo-usar-iw4x-en-la-misma-carpeta-que-mi-juego-de-steam) y no preocuparte por algún tipo de ban.
+- IW4x no edita tus archivos del juego, así que puedes [tener el juego de Steam e IW4x en la misma carpeta](../wiki/Preguntas-frecuentes#puedo-usar-iw4x-en-la-misma-carpeta-que-mi-juego-de-steam) y no preocuparte por algún tipo de ban.
 - Tener múltiples proyectos en la misma carpeta puede causar muchos fallos.
 
 ## Proceso de Instalación
@@ -34,32 +34,27 @@ Estos son los parámetros de la línea de comandos relacionados con el cliente.
 
 ## Código de Colores
 Los códigos de color permiten colorear cualquier texto, principalmente nombres de jugadores y servidores. CoD: MW 2 en sí mismo define los siguientes colores:
-* ^1 - Rojo
-* ^2 - Verde
-* ^3 - Amarillo
-* ^4 - Azul
-* ^5 - Cyan
-* ^6 - Rosa
-* ^7 - Blanco (por defecto)
-* ^8 - Este color cambia según el mapa:
-  * Mapa Americano
-    * Verde Oscuro
-  * Mapa Ruso
-    * Rojo Oscuro
-  * Mapa Británico
-    * Azul Oscuro
-* ^9 - Gris
-* ^0 - Negro
+- `^1` - Rojo
+- `^2` - Verde
+- `^3` - Amarillo
+- `^4` - Azul
+- `^5` - Cyan
+- `^6` - Rosa
+- `^7` - Blanco (por defecto)
+- `^8` - Este color cambia según el mapa:
+  - Mapa Americano: Verde Oscuro
+  - Mapa Ruso: Rojo Oscuro
+  - Mapa Británico: Azul Oscuro
+- `^9` - Gris
+- `^0` - Negro
 
 Además, IW4x introduce nuevos códigos de color para una mayor elegancia:
-* ^: - Arcoíris.
-* ^; - Un color definido por el servidor usando el comando `sv_customTextColor`
-
-Puede dejar que el color del nombre encima de su jugador cambie usando `^^::`
+- `^:` - Arcoíris.
+- `^;` - Un color definido por el servidor usando el comando `sv_customTextColor`
+  - Puede dejar que el color del nombre encima de su jugador cambie usando `^^::`
 
 ## Direct3D 9Ex
-Direct3D 9Ex es una versión mejorada de Direct3D 9 de Microsoft (MSDN: [Direct3D 9Ex Improvements](https://docs.microsoft.com/es-es/windows/desktop/direct3darticles/direct3d-9ex-improvements)).
-
+Direct3D 9Ex es una versión mejorada de Direct3D 9 de Microsoft (Puedes leer más en [MSDN - Direct3D 9Ex Improvements](https://docs.microsoft.com/es-es/windows/desktop/direct3darticles/direct3d-9ex-improvements)).\
 En IW4x se ha implementado para reducir el uso de RAM del juego. Si tienes algún problema, simplemente desactívelo en las opciones de vídeo.
 
 ## Cursor nativo
