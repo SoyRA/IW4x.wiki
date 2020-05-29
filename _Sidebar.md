@@ -21,11 +21,6 @@
   - [Requisitos](../wiki/Servidor#requisitos)
   - [Instrucciones Party](../wiki/Servidor#instrucciones-r%C3%A1pidas-para-alojar-un-servidor-party)
   - [Instrucciones Match](../wiki/Servidor#instrucciones-r%C3%A1pidas-para-alojar-un-servidor-match)
-  - [Docker](https://github.com/Jawesome99/IW4x/wiki/Docker)
-  - [Server API](https://github.com/Jawesome99/IW4x/wiki/IW4x-Server-API)
-- [Mods](https://github.com/Jawesome99/IW4x/wiki/Mods)
-  - [Crear un Mod](https://github.com/Jawesome99/IW4x/wiki/Create-a-mod)
-  - [Crear un Mapa](https://github.com/Jawesome99/IW4x/wiki/Create-a-map)
 - [Optimizar IW4x](../wiki/Optimizar-IW4x)
   - [Cliente](../wiki/Optimizar-IW4x#cliente)
   - [Servidor](../wiki/Optimizar-IW4x#servidor)
@@ -36,5 +31,5 @@
 
 - **MÁS INFO**
   - [Repositorio de Jawesome99](https://github.com/Jawesome99/IW4x)
-  - [Sitio de IW4x](https://iw4x.org/) | Recomendado
+  - [Sitio de IW4x](https://iw4x.org/) (**Recomendado**)
     - [Sitio de IW4x en Tor](https://iw4xcachep26muba.onion/)
