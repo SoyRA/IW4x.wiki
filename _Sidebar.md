@@ -31,3 +31,10 @@
   - [Servidor](../wiki/Optimizar-IW4x#servidor)
 - [Preguntas frecuentes](../wiki/Preguntas-frecuentes)
 - [Solución de Problemas](../wiki/Solución-de-Problemas)
+
+***
+
+- **MÁS INFO**
+  - [Repositorio de Jawesome99](https://github.com/Jawesome99/IW4x)
+  - [Sitio de IW4x](https://iw4x.org/) | Recomendado
+    - [Sitio de IW4x en Tor](https://iw4xcachep26muba.onion/)
