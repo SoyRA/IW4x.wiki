@@ -38,6 +38,8 @@
 ## Instalación / Utilización
 - Compile y ponga el `d3d9.dll` en la carpeta del CoD: MW 2.
   - Oh bien, descargue el [CoD-MOD-31337.zip](../../IW4x/blob/master/Cliente/CoD-MOD-31337.zip) y extrae los 3 archivos en la carpeta del CoD: MW 2.
+  - 🎥 He creado un **vídeo tutorial**, quizás te sea de gran ayuda: [CoD-MOD + IW4x : Descarga e Instalación de Modern Warfare 2 - YouTube](https://www.youtube.com/watch?v=G063eBJ2_mM)
+    - El vídeo se hace como si no tenés nada, donde te tocará descargar e instalar el juego base y se te enseñará a como instalar CoD-MOD e IW4x, jugar en Solo, Crear y Unirte a las Partidas, etc.
 - Los archivos modificados de su elección deben ser puestos en sus respectivas carpetas dentro de la nueva carpeta de datos que se crea automáticamente por el `.dll`.
   - Algunos ejemplos:
     - `CoD MW 2\spdata\english\localizedstrings\example.str`
