@@ -56,6 +56,15 @@
 - **Solución**
   - Reinstala el Juego Base e IW4x, una gran opción es que veas este vídeo: [CoD-MOD + IW4x : Descarga e Instalación de Modern Warfare 2](https://www.youtube.com/watch?v=G063eBJ2_mM).
 
+## Fatal Error con Steam
+- **Descripción del problema**
+  - Debido a una actualización de Steam, obtendrás este error al abrir IW4x mientras tengas Steam abierto.
+    - Debes hacer una de las siguientes soluciones, no todas a la vez.
+- **Soluciones**
+  - Cierra Steam y luego inicia IW4x.
+    - O iniciar IW4x usando `-nosteam` ([ejemplo](https://i.imgur.com/f7oLzNU.png)), así no tendrás que cerrar Steam antes de jugar.
+  - Descarga este [iw4x.dll](https://cdn.discordapp.com/attachments/275267435945263104/718582284604670023/iw4x.dll) y reemplazalo con el original.
+
 ## Fatal Error en Servidor Dedicado
 - **Descripción del problema**
   - Inicias tu Servidor Dedicado y al poco tiempo se cierra con un Fatal Error.
