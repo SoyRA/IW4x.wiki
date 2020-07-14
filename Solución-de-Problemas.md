@@ -63,7 +63,7 @@
 - **Soluciones**
   - Cierra Steam y luego inicia IW4x.
     - O iniciar IW4x usando `-nosteam` ([ejemplo](https://i.imgur.com/f7oLzNU.png)), así no tendrás que cerrar Steam antes de jugar.
-  - Descarga este [iw4x.dll](https://cdn.discordapp.com/attachments/275267435945263104/718582284604670023/iw4x.dll) y reemplazalo con el original.
+  - Descarga este [iw4x.dll](https://cdn.discordapp.com/attachments/265852764238774273/731989409288814712/iw4x.dll) y reemplazalo con el original.
 
 ## Fatal Error en Servidor Dedicado
 - **Descripción del problema**
