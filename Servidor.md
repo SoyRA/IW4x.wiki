@@ -28,8 +28,8 @@ Es un servidor dedicado normal, que utiliza una rotación de mapa, ideal para se
   - Los [DLCs](../wiki/Preguntas-frecuentes#donde-puedo-descargar-los-dlc) no son obligatorios, a menos que quieras jugar algo de un DLC.
 - Permitir `iw4x.exe` en el **Firewall de Windows** (y en cualquier otro Firewall que tengas en uso).
 - Abrir los puertos necesarios en tu Router.
-  - Deberás buscar como hacerlo, algo como `Linksys E900 abrir puertos` en Google (donde `Linksys E900` sería el nombre de tu Router). Pero aquí una [posible guía](https://sjsolojuegos.tk/Forum/viewtopic.php?f=17&t=38) ([Otra Opción](https://www.pcworld.com/article/244314/how-to-forward-ports-on-your-router.html) - [Otra Opción](https://portforward.com/help/call-of-duty-modern-warfare-2/)).
-- [Notepad++](https://sjsolojuegos.tk/Forum/viewtopic.php?f=16&t=25) para editar archivos de configuración (u otro programa que no sea Notepad / WordPad).
+  - Deberás buscar como hacerlo, algo como `Linksys E900 abrir puertos` en Google (donde `Linksys E900` sería el nombre de tu Router). Pero aquí una [posible guía](https://sjsolojuegos.cf/Forum/viewtopic.php?f=17&t=38) ([Otra Opción](https://www.pcworld.com/article/244314/how-to-forward-ports-on-your-router.html) - [Otra Opción](https://portforward.com/help/call-of-duty-modern-warfare-2/)).
+- [Notepad++](https://sjsolojuegos.cf/Forum/viewtopic.php?f=16&t=25) para editar archivos de configuración (u otro programa que no sea Notepad / WordPad).
 - Conocimientos básicos sobre su Sistema Operativo actual.
 - Sentido común (en el caso de un servidor público).
 

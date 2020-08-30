@@ -232,5 +232,5 @@ Valores de 3 en cada uno significará que hay `3 * 3 / 1 segundo = 9 servidores 
 ```c
 // Si tu resolución nativa es de 1920x1080, puedes escribir esto en la consola para tener un "Modo Ventana (Sin Bordes)".
 // Tambien puedes usar programas como "Borderless Gaming" (https://github.com/Codeusa/Borderless-Gaming) para jugar en "Modo Ventana (Sin Bordes)" (mucho más preciso).
-r_mode "1920x1080"; r_aspectRatio "wide 16:9"; r_fullscreen "0"; r_noborder "0"; vid_xpos "-3"; vid_ypos "-26"; vid_restart
+r_mode "1920x1080"; r_aspectRatio "wide 16:9"; r_fullscreen "0"; r_noborder "1"; vid_xpos "0"; vid_ypos "0"; vid_restart
 ```
